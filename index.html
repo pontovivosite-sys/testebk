@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SaborPro — Braseiro Burger</title>
+    <meta name="description" content="Plataforma white-label de delivery para restaurantes, lanchonetes e marmitarias com loja do cliente e painel completo do lojista." />
+    <meta property="og:title" content="SaborPro — Braseiro Burger" />
+    <meta property="og:description" content="Plataforma white-label de delivery para restaurantes, lanchonetes e marmitarias com loja do cliente e painel completo do lojista." />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Sora:wght@700;800&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=block" rel="stylesheet" />
+    <style>
+      html, body {
+        background-color: #14100D;
+        color: #FFFFFF;
+        margin: 0;
+        font-family: "Manrope", system-ui, -apple-system, sans-serif;
+      }
+    </style>
+    <script>
+      window.__loadSaborProStatic = function () {
+        if (window.__SABORPRO_MOUNTED__ || window.__SABORPRO_STATIC_LOADING__) return;
+        window.__SABORPRO_STATIC_LOADING__ = true;
+        var link = document.createElement('link');
+        link.rel = 'stylesheet';
+        link.href = './docs/app.css';
+        document.head.appendChild(link);
+
+        var script = document.createElement('script');
+        script.src = './docs/app.js';
+        script.onerror = function () {
+          var root = document.getElementById('root');
+          if (root && root.childElementCount === 0) {
+            root.innerHTML =
+              '<div style="min-height:100vh;display:flex;align-items:center;justify-content:center;padding:24px;box-sizing:border-box;background:#14100D;color:#fff">' +
+                '<div style="max-width:440px;width:100%;background:#241A12;border:1px solid #4A3A2C;border-radius:16px;padding:24px;text-align:center">' +
+                  '<h1 style="font-family:Sora,sans-serif;font-size:20px;margin:0 0 10px;color:#FFCC00">SaborPro — Braseiro Burger</h1>' +
+                  '<p style="font-size:14px;line-height:1.5;color:#D8C7B4;margin:0 0 18px">Não foi possível carregar os arquivos estáticos. Abra <strong>docs/index.html</strong> ou rode <code>npm install && npm run dev</code>.</p>' +
+                  '<a href="./docs/index.html" style="display:inline-block;background:#FFCC00;color:#14100D;font-weight:700;text-decoration:none;padding:12px 20px;border-radius:999px;font-size:14px">Abrir docs/index.html</a>' +
+                '</div>' +
+              '</div>';
+          }
+        };
+        document.body.appendChild(script);
+      };
+    </script>
+  </head>
+  <body class="bg-[#14100D] text-white font-body antialiased">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx" onerror="window.__loadSaborProStatic && window.__loadSaborProStatic()"></script>
+    <script>
+      (function () {
+        if (window.location.protocol === 'file:') {
+          window.__loadSaborProStatic();
+        } else {
+          window.setTimeout(function () {
+            var root = document.getElementById('root');
+            if (!window.__SABORPRO_MOUNTED__ && root && root.childElementCount === 0) {
+              window.__loadSaborProStatic();
+            }
+          }, 1200);
+        }
+      })();
+    </script>
+  </body>
+</html>

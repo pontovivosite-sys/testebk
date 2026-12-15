@@ -1,0 +1,360 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand-yellow: #FFCC00;
+  --color-on-brand-yellow: #14100D;
+  --color-brand-red: #E01E26;
+  --color-on-brand-red: #FFFFFF;
+  --color-whatsapp: #22C55E;
+  --color-on-whatsapp: #072B14;
+  --color-success: #22C55E;
+  --color-on-success: #072B14;
+  --color-error: #E01E26;
+  --color-on-error: #FFFFFF;
+
+  --color-light-primary: #E01E26;
+  --color-light-on-primary: #FFFFFF;
+  --color-light-surface: #FFF8F0;
+  --color-light-on-surface: #1F1B17;
+  --color-light-surface-container: #FFFFFF;
+  --color-light-on-surface-container: #1F1B17;
+  --color-light-surface-container-high: #F7F3EE;
+  --color-light-on-surface-variant: #645D59;
+  --color-light-outline: #E5DDD5;
+
+  --color-dark-primary: #FFCC00;
+  --color-dark-on-primary: #14100D;
+  --color-dark-surface: #14100D;
+  --color-dark-on-surface: #FFFFFF;
+  --color-dark-surface-container: #241A12;
+  --color-dark-on-surface-container: #FFFFFF;
+  --color-dark-surface-container-high: #2E2116;
+  --color-dark-on-surface-variant: #D8C7B4;
+  --color-dark-outline: #4A3A2C;
+
+  --font-display: "Sora", sans-serif;
+  --font-headline: "Sora", sans-serif;
+  --font-title: "Manrope", sans-serif;
+  --font-price: "Sora", sans-serif;
+  --font-body: "Manrope", sans-serif;
+  --font-label: "Manrope", sans-serif;
+  --font-mono: "Space Mono", monospace;
+
+  --spacing-gutter-xs: 4px;
+  --spacing-gutter-sm: 8px;
+  --spacing-gutter-md: 12px;
+  --spacing-gutter-lg: 16px;
+  --spacing-gutter-xl: 24px;
+  --spacing-section: 32px;
+  --spacing-page-margin: 16px;
+
+  --radius-sm: 8px;
+  --radius-md: 16px;
+  --radius-lg: 20px;
+  --radius-xl: 24px;
+  --radius-2xl: 28px;
+}
+
+/* ==========================================================================
+   SISTEMA DE MOTION — TOKENS ÚNICOS (PASSO 2)
+   Durações: micro 120–180ms, padrão 220–300ms, destaque 350–500ms
+   Easings: enter ease-out, exit ease-in, pop com leve overshoot
+   Performance: apenas transform e opacity em animações
+   ========================================================================== */
+:root {
+  --motion-duration-micro: 150ms;
+  --motion-duration-standard: 260ms;
+  --motion-duration-emphasis: 420ms;
+
+  --motion-ease-enter: cubic-bezier(0.16, 1, 0.3, 1);
+  --motion-ease-exit: cubic-bezier(0.4, 0, 1, 1);
+  --motion-ease-pop: cubic-bezier(0.34, 1.4, 0.64, 1);
+  --motion-ease-standard: cubic-bezier(0.2, 0, 0, 1);
+
+  --motion-offset-y: 12px;
+  --motion-scale-press: 0.98;
+  --motion-scale-pop: 1.04;
+  --motion-stagger-step: 45ms;
+}
+
+/* Typography helpers matching Stitch design tokens */
+.text-display-lg { font-size: 40px; line-height: 44px; letter-spacing: -0.5px; font-weight: 800; }
+.text-display-lg-mobile { font-size: 28px; line-height: 32px; letter-spacing: -0.3px; font-weight: 800; }
+.text-headline-lg { font-size: 32px; line-height: 38px; letter-spacing: -0.25px; font-weight: 800; }
+.text-headline-lg-mobile { font-size: 24px; line-height: 28px; letter-spacing: -0.2px; font-weight: 800; }
+.text-headline-md { font-size: 20px; line-height: 26px; letter-spacing: 0.2px; font-weight: 700; }
+.text-title-lg { font-size: 18px; line-height: 24px; font-weight: 700; }
+.text-title-md { font-size: 16px; line-height: 22px; font-weight: 700; }
+.text-price-lg { font-size: 22px; line-height: 26px; font-weight: 800; }
+.text-price-md { font-size: 18px; line-height: 22px; font-weight: 800; }
+.text-body-md { font-size: 14px; line-height: 20px; font-weight: 500; }
+.text-body-sm { font-size: 13px; line-height: 18px; font-weight: 400; }
+.text-label-lg { font-size: 14px; line-height: 20px; font-weight: 700; }
+.text-label-md { font-size: 12px; line-height: 16px; font-weight: 700; }
+.text-label-sm { font-size: 11px; line-height: 14px; font-weight: 600; }
+.text-mono-md { font-size: 13px; line-height: 18px; font-weight: 400; }
+
+.material-symbols-outlined {
+  display: inline-block;
+  width: 1em;
+  height: 1em;
+  line-height: 1 !important;
+  box-sizing: content-box;
+  overflow: hidden;
+  white-space: nowrap;
+  direction: ltr;
+  vertical-align: middle;
+  font-variation-settings: 'FILL' 0, 'wght' 500, 'GRAD' 0, 'opsz' 24;
+}
+
+.no-scrollbar::-webkit-scrollbar { display: none; }
+.no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+
+/* Keyframe Animations (transform & opacity only) */
+@keyframes sp-fade-up {
+  from {
+    opacity: 0;
+    transform: translateY(var(--motion-offset-y));
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes sp-fade-in {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes sp-sheet-up {
+  from {
+    opacity: 0;
+    transform: translateY(36px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes sp-modal-pop {
+  from {
+    opacity: 0;
+    transform: scale(0.96) translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1) translateY(0);
+  }
+}
+
+@keyframes sp-pop-badge {
+  0% { transform: scale(0.8); opacity: 0.4; }
+  65% { transform: scale(1.12); opacity: 1; }
+  100% { transform: scale(1); opacity: 1; }
+}
+
+@keyframes sp-img-hop {
+  0% { transform: scale(1); }
+  45% { transform: scale(1.06) translateY(-3px); }
+  100% { transform: scale(1) translateY(0); }
+}
+
+@keyframes sp-float-slow {
+  0%, 100% { transform: translateY(0px) rotate(0deg); }
+  50% { transform: translateY(-6px) rotate(2deg); }
+}
+
+@keyframes sp-float-alt {
+  0%, 100% { transform: translateY(0px) rotate(0deg); }
+  50% { transform: translateY(5px) rotate(-2.5deg); }
+}
+
+@keyframes sp-shake-field {
+  0%, 100% { transform: translateX(0); }
+  20% { transform: translateX(-6px); }
+  45% { transform: translateX(5px); }
+  70% { transform: translateX(-3px); }
+  85% { transform: translateX(2px); }
+}
+
+@keyframes sp-slide-from-right {
+  from { opacity: 0; transform: translateX(18px); }
+  to { opacity: 1; transform: translateX(0); }
+}
+
+@keyframes sp-slide-from-left {
+  from { opacity: 0; transform: translateX(-18px); }
+  to { opacity: 1; transform: translateX(0); }
+}
+
+@keyframes sp-check-draw {
+  from { stroke-dashoffset: 60; }
+  to { stroke-dashoffset: 0; }
+}
+
+@keyframes sp-check-circle {
+  0% { transform: scale(0.82); opacity: 0; }
+  65% { transform: scale(1.05); opacity: 1; }
+  100% { transform: scale(1); opacity: 1; }
+}
+
+@keyframes sp-receipt-print {
+  0% {
+    opacity: 0;
+    transform: translateY(28px);
+  }
+  70% {
+    opacity: 1;
+    transform: translateY(-2px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes sp-shimmer {
+  0% { transform: translateX(-100%); }
+  100% { transform: translateX(100%); }
+}
+
+@keyframes sp-bar-rise {
+  from {
+    opacity: 0;
+    transform: scaleY(0.15);
+  }
+  to {
+    opacity: 1;
+    transform: scaleY(1);
+  }
+}
+
+/* Utility classes driven by motion tokens */
+.animate-sp-enter {
+  animation: sp-fade-up var(--motion-duration-standard) var(--motion-ease-enter) both;
+}
+
+.animate-sp-emphasis {
+  animation: sp-fade-up var(--motion-duration-emphasis) var(--motion-ease-enter) both;
+}
+
+.animate-sp-fade {
+  animation: sp-fade-in var(--motion-duration-standard) var(--motion-ease-enter) both;
+}
+
+.animate-sp-sheet {
+  animation: sp-sheet-up var(--motion-duration-standard) var(--motion-ease-enter) both;
+}
+
+.animate-sp-modal {
+  animation: sp-modal-pop var(--motion-duration-standard) var(--motion-ease-enter) both;
+}
+
+.animate-sp-pop {
+  animation: sp-pop-badge var(--motion-duration-standard) var(--motion-ease-pop) both;
+}
+
+.animate-sp-img-hop {
+  animation: sp-img-hop var(--motion-duration-emphasis) var(--motion-ease-pop);
+}
+
+.animate-sp-float-a {
+  animation: sp-float-slow 5.2s ease-in-out infinite;
+}
+
+.animate-sp-float-b {
+  animation: sp-float-alt 6.4s ease-in-out infinite;
+}
+
+.animate-sp-shake {
+  animation: sp-shake-field var(--motion-duration-emphasis) var(--motion-ease-standard);
+}
+
+.animate-sp-step-next {
+  animation: sp-slide-from-right var(--motion-duration-standard) var(--motion-ease-enter) both;
+}
+
+.animate-sp-step-prev {
+  animation: sp-slide-from-left var(--motion-duration-standard) var(--motion-ease-enter) both;
+}
+
+.animate-sp-receipt {
+  animation: sp-receipt-print var(--motion-duration-emphasis) var(--motion-ease-enter) both;
+}
+
+.animate-sp-bar {
+  transform-origin: bottom;
+  animation: sp-bar-rise var(--motion-duration-emphasis) var(--motion-ease-enter) both;
+}
+
+.sp-press {
+  transition:
+    transform var(--motion-duration-micro) var(--motion-ease-enter),
+    background-color var(--motion-duration-micro) var(--motion-ease-standard),
+    border-color var(--motion-duration-micro) var(--motion-ease-standard),
+    color var(--motion-duration-micro) var(--motion-ease-standard),
+    opacity var(--motion-duration-micro) var(--motion-ease-standard);
+}
+.sp-press:active:not(:disabled) {
+  transform: scale(var(--motion-scale-press));
+}
+
+.sp-theme-transition {
+  transition:
+    background-color var(--motion-duration-standard) var(--motion-ease-standard),
+    color var(--motion-duration-standard) var(--motion-ease-standard),
+    border-color var(--motion-duration-standard) var(--motion-ease-standard);
+}
+
+.sp-skeleton {
+  position: relative;
+  overflow: hidden;
+}
+.sp-skeleton::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.08), transparent);
+  animation: sp-shimmer 1.3s ease-in-out infinite;
+}
+
+/* Smooth height collapse/expand via CSS grid */
+.sp-collapse {
+  display: grid;
+  grid-template-rows: 1fr;
+  opacity: 1;
+  transition:
+    grid-template-rows var(--motion-duration-standard) var(--motion-ease-enter),
+    opacity var(--motion-duration-standard) var(--motion-ease-enter);
+}
+.sp-collapse[data-collapsed="true"] {
+  grid-template-rows: 0fr;
+  opacity: 0;
+}
+.sp-collapse > div {
+  overflow: hidden;
+}
+
+/* Thermal receipt serrated cut edge */
+.sp-receipt-serrated {
+  background-image: radial-gradient(circle at 8px 0, transparent 5px, currentColor 5.5px);
+  background-size: 16px 8px;
+  background-repeat: repeat-x;
+}
+
+/* Accessibility: reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+  .animate-sp-float-a,
+  .animate-sp-float-b,
+  .animate-pulse {
+    animation: none !important;
+  }
+}

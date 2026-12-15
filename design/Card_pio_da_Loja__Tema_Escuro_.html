@@ -1,0 +1,400 @@
+<!DOCTYPE html><html lang="pt-BR"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Braseiro Burger — Cardápio</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="59a897be1b31094e===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'brand-yellow': '#FFCC00',
+        'on-brand-yellow': '#14100D',
+        'brand-red': '#E01E26',
+        'on-brand-red': '#FFFFFF',
+        'whatsapp': '#22C55E',
+        'on-whatsapp': '#072B14',
+        'success': '#22C55E',
+        'on-success': '#072B14',
+        'error': '#E01E26',
+        'on-error': '#FFFFFF',
+        'light-primary': '#E01E26',
+        'light-on-primary': '#FFFFFF',
+        'light-surface': '#FFF8F0',
+        'light-on-surface': '#1F1B17',
+        'light-surface-container': '#FFFFFF',
+        'light-on-surface-container': '#1F1B17',
+        'light-surface-container-high': '#F7F3EE',
+        'light-on-surface-variant': '#645D59',
+        'light-outline': '#E5DDD5',
+        'dark-primary': '#FFCC00',
+        'dark-on-primary': '#14100D',
+        'dark-surface': '#14100D',
+        'dark-on-surface': '#FFFFFF',
+        'dark-surface-container': '#241A12',
+        'dark-on-surface-container': '#FFFFFF',
+        'dark-surface-container-high': '#2E2116',
+        'dark-on-surface-variant': '#D8C7B4',
+        'dark-outline': '#4A3A2C',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '14px',
+        'md': '16px',
+        'lg': '20px',
+        'xl': '24px',
+        '2xl': '28px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '32px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Sora"', 'sans-serif'],
+        'headline': ['"Sora"', 'sans-serif'],
+        'title': ['"Manrope"', 'sans-serif'],
+        'price': ['"Sora"', 'sans-serif'],
+        'body': ['"Manrope"', 'sans-serif'],
+        'label': ['"Manrope"', 'sans-serif'],
+        'mono': ['"Space Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '800' }],
+        'display-lg-mobile': ['28px', { lineHeight: '32px', letterSpacing: '-0.3px', fontWeight: '800' }],
+        'headline-lg': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '800' }],
+        'headline-lg-mobile': ['24px', { lineHeight: '28px', letterSpacing: '-0.2px', fontWeight: '800' }],
+        'headline-md': ['20px', { lineHeight: '26px', letterSpacing: '0.2px', fontWeight: '700' }],
+        'title-lg': ['18px', { lineHeight: '24px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '22px', fontWeight: '700' }],
+        'price-lg': ['22px', { lineHeight: '26px', fontWeight: '800' }],
+        'price-md': ['18px', { lineHeight: '22px', fontWeight: '800' }],
+        'body-md': ['14px', { lineHeight: '20px', fontWeight: '500' }],
+        'body-sm': ['13px', { lineHeight: '18px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', fontWeight: '700' }],
+        'label-md': ['12px', { lineHeight: '16px', fontWeight: '700' }],
+        'label-sm': ['11px', { lineHeight: '14px', fontWeight: '600' }],
+        'mono-md': ['13px', { lineHeight: '18px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '250ms',
+        'surface-exit': '180ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&amp;family=Sora:wght@700;800&amp;family=Space+Mono:wght@400;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+    .no-scrollbar::-webkit-scrollbar { display: none; }
+    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+    @media (prefers-reduced-motion: reduce) {
+      .animate-pulse { animation: none; }
+    }
+  </style>
+</head>
+<body class="bg-dark-surface text-dark-on-surface font-body antialiased">
+  <div class="min-h-screen max-w-md mx-auto bg-dark-surface flex flex-col pb-28">
+
+    <!-- Sticky Store Header & Search & Category Pills -->
+    <header class="sticky top-0 z-20 bg-dark-surface border-b border-dark-outline pt-gutter-md pb-gutter-md flex flex-col gap-gutter-md">
+      <div class="px-page-margin flex items-center justify-between gap-gutter-sm">
+        <div class="flex items-center gap-gutter-sm">
+          <a href="../loja-home/HomeDaLoja.html" aria-label="Voltar para a home da loja" class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-dark-surface-container border border-dark-outline text-dark-on-surface">
+            <span class="material-symbols-outlined" aria-hidden="true">arrow_back</span>
+          </a>
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrBbVvqvGSAm3lPEGQNVbEYB2IP0L0pQ6rhwVVneuSGX5js9s4QN3tsASits0pJhZMmokzUnYuhw3Q19V0bZZs29YlfgBofGldzCtzjXCYGz48sJZhUpdmyCvNvyjKV3NJ5g1-LJcKEtz4uG6AWrB9IHk4NAj-quN8QNhVZEkwi-un3ZG8fERpX97sECsrcKHH6S2h26dAAV4nRcKTLqRIeK_IUo0lghS-woAD8yuIgksMKdLY1YKXqU" alt="Logo Braseiro Burger" class="w-10 h-10 rounded-full object-cover border border-brand-yellow shrink-0" data-stitch-original-src="d6c667d3f635102e===../../images/logo_braseiro.jpg">
+          <div>
+            <h1 class="font-headline text-title-md text-dark-on-surface" data-design-text-token="title-md">Braseiro Burger</h1>
+            <p class="font-body text-label-sm text-dark-on-surface-variant tabular-nums" data-design-text-token="label-sm">Entrega 30–45 min • Taxa R$ 6,00</p>
+          </div>
+        </div>
+
+        <!-- COMPONENT: chip-with-icon -->
+        <div data-component-id="chip-with-icon" data-component-type="chip" data-component-variant="with-icon" class="inline-flex items-center gap-gutter-xs min-h-[32px] px-gutter-md py-gutter-xs rounded-full bg-dark-surface-container border border-dark-outline text-dark-on-surface font-label text-label-md shrink-0">
+          <span class="w-2 h-2 rounded-full bg-success animate-pulse inline-block" aria-hidden="true"></span>
+          <span data-design-text-token="label-md">Aberto</span>
+        </div>
+      </div>
+
+      <!-- Searchbar -->
+      <div class="px-page-margin">
+        <!-- COMPONENT: searchbar-standard -->
+        <form data-component-id="searchbar-standard" data-component-type="searchbar" data-component-variant="standard" role="search" onsubmit="return false;" class="relative flex items-center w-full rounded-full bg-dark-surface-container border border-dark-outline px-gutter-lg min-h-[44px] focus-within:border-dark-primary">
+          <input id="menu-search" type="search" aria-label="Buscar no cardápio" placeholder="Buscar lanche, combo ou bebida..." class="w-full bg-transparent border-none text-dark-on-surface placeholder-dark-on-surface-variant font-body text-body-md focus:ring-0 p-0 pr-gutter-sm">
+          <button type="submit" aria-label="Buscar" class="inline-flex items-center justify-center w-8 h-8 rounded-full text-dark-primary">
+            <span class="material-symbols-outlined" aria-hidden="true">search</span>
+          </button>
+        </form>
+      </div>
+
+      <!-- Scrollable Category Pills -->
+      <nav aria-label="Categorias do cardápio" class="flex items-center gap-gutter-sm overflow-x-auto no-scrollbar px-page-margin">
+        <!-- COMPONENT: chip-action -->
+        <button data-component-id="chip-action" data-component-type="chip" data-component-variant="filter" data-category="hamburgueres" type="button" aria-pressed="false" class="cat-pill inline-flex items-center justify-center min-h-[40px] px-gutter-lg py-gutter-sm rounded-full bg-dark-surface-container border border-dark-outline text-dark-on-surface font-label text-label-md whitespace-nowrap transition-colors duration-state-change ease-state-change">
+          <span data-design-text-token="label-md">Hambúrgueres</span>
+        </button>
+
+        <!-- COMPONENT: chip-action-selected -->
+        <button data-component-id="chip-action-selected" data-component-type="chip" data-component-variant="filter" data-category="artesanais" type="button" aria-pressed="true" class="cat-pill inline-flex items-center justify-center min-h-[40px] px-gutter-lg py-gutter-sm rounded-full bg-dark-primary text-dark-on-primary font-headline text-label-md whitespace-nowrap transition-colors duration-state-change ease-state-change">
+          <span data-design-text-token="label-md">Artesanais</span>
+        </button>
+
+        <!-- COMPONENT: chip-action -->
+        <button data-component-id="chip-action" data-component-type="chip" data-component-variant="filter" data-category="combos" type="button" aria-pressed="false" class="cat-pill inline-flex items-center justify-center min-h-[40px] px-gutter-lg py-gutter-sm rounded-full bg-dark-surface-container border border-dark-outline text-dark-on-surface font-label text-label-md whitespace-nowrap transition-colors duration-state-change ease-state-change">
+          <span data-design-text-token="label-md">Combos</span>
+        </button>
+
+        <!-- COMPONENT: chip-action -->
+        <button data-component-id="chip-action" data-component-type="chip" data-component-variant="filter" data-category="porcoes" type="button" aria-pressed="false" class="cat-pill inline-flex items-center justify-center min-h-[40px] px-gutter-lg py-gutter-sm rounded-full bg-dark-surface-container border border-dark-outline text-dark-on-surface font-label text-label-md whitespace-nowrap transition-colors duration-state-change ease-state-change">
+          <span data-design-text-token="label-md">Porções</span>
+        </button>
+
+        <!-- COMPONENT: chip-action -->
+        <button data-component-id="chip-action" data-component-type="chip" data-component-variant="filter" data-category="acai" type="button" aria-pressed="false" class="cat-pill inline-flex items-center justify-center min-h-[40px] px-gutter-lg py-gutter-sm rounded-full bg-dark-surface-container border border-dark-outline text-dark-on-surface font-label text-label-md whitespace-nowrap transition-colors duration-state-change ease-state-change">
+          <span data-design-text-token="label-md">Açaí</span>
+        </button>
+      </nav>
+    </header>
+
+    <!-- Menu Sections -->
+    <main class="px-page-margin pt-gutter-lg flex flex-col gap-gutter-xl">
+
+      <!-- Section: ARTESANAIS -->
+      <section id="sec-artesanais" class="flex flex-col gap-gutter-md">
+        <div class="flex items-baseline justify-between">
+          <h2 class="font-headline text-headline-md uppercase tracking-wide text-dark-on-surface" data-design-text-token="headline-md">Artesanais</h2>
+          <span class="font-label text-label-md text-dark-on-surface-variant" data-design-text-token="label-md">3 opções</span>
+        </div>
+
+        <div class="flex flex-col gap-gutter-md">
+          <!-- Item 1 (with active count badge) -->
+          <!-- COMPONENT: card-action -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" data-item-name="Braseiro Duplo Bacon" data-item-price="36.90" class="menu-card rounded-lg bg-dark-surface-container border border-dark-outline p-gutter-md flex items-stretch justify-between gap-gutter-md">
+            <div class="flex flex-col justify-between flex-1 min-w-0">
+              <header class="flex flex-col gap-gutter-xs">
+                <div class="flex items-center gap-gutter-sm">
+                  <h3 class="font-headline text-title-lg text-dark-on-surface" data-design-text-token="title-lg">Braseiro Duplo Bacon</h3>
+                  <span class="item-badge inline-flex items-center justify-center min-w-[24px] h-6 px-gutter-sm rounded-full bg-dark-primary text-dark-on-primary font-headline text-label-md tabular-nums" data-design-text-token="label-md">2</span>
+                </div>
+                <p class="font-body text-body-sm text-dark-on-surface-variant" data-design-text-token="body-sm">Dois blends 160g na brasa, cheddar cremoso, bacon crocante e maionese defumada no brioche.</p>
+              </header>
+              <footer class="mt-gutter-sm flex items-center justify-between">
+                <span class="font-price text-price-md text-dark-primary tabular-nums" data-design-text-token="price-md">R$ 36,90</span>
+              </footer>
+            </div>
+            <div class="relative w-28 h-28 shrink-0 rounded-md overflow-hidden bg-dark-surface-container-high">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDe9r8-V8Ux1UvZajsice9PHYaOY12bTUuLCUkzbT1UNEPJV9RFpFTs99TjTVGUlH3ZPwu-BNIIjb_p9w_crWXdGDiHtS1M-kNk1tQs_GzHM-h0ZcgEyHF2qH9hsc2Gd42lNgRFYpOIJrauuOLrNCA3-UAuHC1ghAIucmSufXPKWA8yhv5RfyBGXsKZSq9sLzfi0Kw1yPbxoGRWF9rlJU17_sU0ZGCNSvL_8tiesfi8DUltXqaBsGaU6jUwNw" alt="Braseiro Duplo Bacon" class="w-full h-full object-cover" data-stitch-original-src="c71af26e070461a7===../../images/burger_duplo_bacon.jpg">
+              <button type="button" aria-label="Adicionar Braseiro Duplo Bacon" class="add-btn absolute bottom-gutter-xs right-gutter-xs inline-flex items-center justify-center w-11 h-11 rounded bg-dark-primary text-dark-on-primary shadow-md transition-transform duration-state-change ease-state-change active:scale-90">
+                <span class="material-symbols-outlined text-title-lg" aria-hidden="true">add</span>
+              </button>
+            </div>
+          </article>
+
+          <!-- Item 2 -->
+          <!-- COMPONENT: card-action -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" data-item-name="Smash Clássico Americano" data-item-price="27.90" class="menu-card rounded-lg bg-dark-surface-container border border-dark-outline p-gutter-md flex items-stretch justify-between gap-gutter-md">
+            <div class="flex flex-col justify-between flex-1 min-w-0">
+              <header class="flex flex-col gap-gutter-xs">
+                <h3 class="font-headline text-title-lg text-dark-on-surface" data-design-text-token="title-lg">Smash Clássico Americano</h3>
+                <p class="font-body text-body-sm text-dark-on-surface-variant" data-design-text-token="body-sm">Blend 100g prensado na chapa, queijo prato derretido, picles artesanal e molho especial.</p>
+              </header>
+              <footer class="mt-gutter-sm flex items-center justify-between">
+                <span class="font-price text-price-md text-dark-primary tabular-nums" data-design-text-token="price-md">R$ 27,90</span>
+              </footer>
+            </div>
+            <div class="relative w-28 h-28 shrink-0 rounded-md overflow-hidden bg-dark-surface-container-high">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDXiMP7DTzhiGEk1Uj53DvYytGtZVS2scsvBS9ecN7Nw3FP3yC6F7SHfnHV0JoHIDAGJqrO-Y2k4cEyclf0AAbN3NsVQmvRb-YcIQzKTtJGSg8oG4sQxhEC-GprYaFoYcINdokhEFPGytOprGOnc9ujpkWD3MRUSmUYphA0mzEA3lnsK0KKWPLGxcwW00IGUWPFV81yhV1QcoJ6G0U5ip9UECk3jXiHT4EW-0252ppXsiC9yhZXSV-NxB9DT_jGwTc" alt="Smash Clássico Americano" class="w-full h-full object-cover" data-stitch-original-src="2eaa9b89d12271d6===../../images/burger_smash_classico.jpg">
+              <button type="button" aria-label="Adicionar Smash Clássico Americano" class="add-btn absolute bottom-gutter-xs right-gutter-xs inline-flex items-center justify-center w-11 h-11 rounded bg-dark-primary text-dark-on-primary shadow-md transition-transform duration-state-change ease-state-change active:scale-90">
+                <span class="material-symbols-outlined text-title-lg" aria-hidden="true">add</span>
+              </button>
+            </div>
+          </article>
+
+          <!-- Item 3 -->
+          <!-- COMPONENT: card-action -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" data-item-name="Costela BBQ Artesanal" data-item-price="39.90" class="menu-card rounded-lg bg-dark-surface-container border border-dark-outline p-gutter-md flex items-stretch justify-between gap-gutter-md">
+            <div class="flex flex-col justify-between flex-1 min-w-0">
+              <header class="flex flex-col gap-gutter-xs">
+                <h3 class="font-headline text-title-lg text-dark-on-surface" data-design-text-token="title-lg">Costela BBQ Artesanal</h3>
+                <p class="font-body text-body-sm text-dark-on-surface-variant" data-design-text-token="body-sm">Costela bovina desfiada 8h, barbecue rústico, cebola crispy e queijo muçarela.</p>
+              </header>
+              <footer class="mt-gutter-sm flex items-center justify-between">
+                <span class="font-price text-price-md text-dark-primary tabular-nums" data-design-text-token="price-md">R$ 39,90</span>
+              </footer>
+            </div>
+            <div class="relative w-28 h-28 shrink-0 rounded-md overflow-hidden bg-dark-surface-container-high">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrD6fNXV5Hx-vqaQUlV_BP0fWt6Rb5m8smfrEo3tldHvRBSu3UCZW3Hna4Li8hQZ4fz4i1ulTmG4jLdj8U01fxevKrxYBeq9O29yhHKpy8B0Bjn-b0H6w-hC9_hF_9qYsgSDx8b3f8tLPDemUUey2wYeUvJdeHn3InnMu65BP1p_jWbN92r9Sf0dyvhp7CBiIgayjp28qhJGHi_ONtPdMeg3FIm5ewfSabGKz244B5FYSlNsbdpLkfHEHPvtwdI" alt="Costela BBQ Artesanal" class="w-full h-full object-cover" data-stitch-original-src="40e9da8eaf855227===../../images/burger_costela_bbq.jpg">
+              <button type="button" aria-label="Adicionar Costela BBQ Artesanal" class="add-btn absolute bottom-gutter-xs right-gutter-xs inline-flex items-center justify-center w-11 h-11 rounded bg-dark-primary text-dark-on-primary shadow-md transition-transform duration-state-change ease-state-change active:scale-90">
+                <span class="material-symbols-outlined text-title-lg" aria-hidden="true">add</span>
+              </button>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- Section: COMBOS -->
+      <section id="sec-combos" class="flex flex-col gap-gutter-md">
+        <div class="flex flex-col gap-gutter-xs">
+          <h2 class="font-headline text-headline-md uppercase tracking-wide text-dark-on-surface" data-design-text-token="headline-md">Combos</h2>
+          <p class="font-body text-body-sm text-dark-on-surface-variant" data-design-text-token="body-sm">Toque no combo para escolher bebidas e adicionar acréscimos.</p>
+        </div>
+
+        <!-- COMPONENT: card-action -->
+        <article data-component-id="card-action" data-component-type="card" data-component-variant="action" data-item-name="Combo Casal Braseiro" data-item-price="79.90" class="menu-card rounded-lg bg-dark-surface-container border border-dark-outline p-gutter-md flex items-stretch justify-between gap-gutter-md">
+          <div class="flex flex-col justify-between flex-1 min-w-0">
+            <header class="flex flex-col gap-gutter-xs">
+              <h3 class="font-headline text-title-lg text-dark-on-surface" data-design-text-token="title-lg">Combo Casal Braseiro</h3>
+              <p class="font-body text-body-sm text-dark-on-surface-variant" data-design-text-token="body-sm">2 Smash Clássicos + Batata Média + 2 Refrigerantes lata 350ml.</p>
+            </header>
+            <footer class="mt-gutter-sm flex items-center justify-between">
+              <span class="font-price text-price-md text-dark-primary tabular-nums" data-design-text-token="price-md">R$ 79,90</span>
+            </footer>
+          </div>
+          <div class="relative w-28 h-28 shrink-0 rounded-md overflow-hidden bg-dark-surface-container-high">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrCfM698uwNqs6ANA0XsXTEGdqx0uu0_zUqt2qNLTwq7-ty6c4qAfDVYWOGbqtPtpxtEZjUXo-uV_0BJ5jL3iE_gOH1VE4fFZEk5AxdzuLdga4hAS5-o1m0u6LvyWccTIGe2mhVsKcYfzqIYiDQuQ5myZefn4Ut3En7jfCBL_42YYVVaE1uOIvgDv7o9y1fMiJ_4CGYtkR7FXyrj49_wC2UUhgBbErOR6Crhf7nfYzZ_0ImVmxwE" alt="Combo Casal Braseiro" class="w-full h-full object-cover" data-stitch-original-src="cb19e9797d72c6ce===../../images/combo_casal.jpg">
+            <button type="button" aria-label="Adicionar Combo Casal Braseiro" class="add-btn absolute bottom-gutter-xs right-gutter-xs inline-flex items-center justify-center w-11 h-11 rounded bg-dark-primary text-dark-on-primary shadow-md transition-transform duration-state-change ease-state-change active:scale-90">
+              <span class="material-symbols-outlined text-title-lg" aria-hidden="true">add</span>
+            </button>
+          </div>
+        </article>
+      </section>
+
+      <!-- Section: PORÇÕES & AÇAÍ -->
+      <section id="sec-porcoes" class="flex flex-col gap-gutter-md">
+        <h2 class="font-headline text-headline-md uppercase tracking-wide text-dark-on-surface" data-design-text-token="headline-md">Porções &amp; Açaí</h2>
+
+        <div class="flex flex-col gap-gutter-md">
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" data-item-name="Batata Cheddar &amp; Bacon" data-item-price="24.90" class="menu-card rounded-lg bg-dark-surface-container border border-dark-outline p-gutter-md flex items-stretch justify-between gap-gutter-md">
+            <div class="flex flex-col justify-between flex-1 min-w-0">
+              <header class="flex flex-col gap-gutter-xs">
+                <h3 class="font-headline text-title-lg text-dark-on-surface" data-design-text-token="title-lg">Batata Cheddar &amp; Bacon</h3>
+                <p class="font-body text-body-sm text-dark-on-surface-variant" data-design-text-token="body-sm">Porção 400g crocante coberta com cheddar cremoso e cubos de bacon.</p>
+              </header>
+              <footer class="mt-gutter-sm flex items-center justify-between">
+                <span class="font-price text-price-md text-dark-primary tabular-nums" data-design-text-token="price-md">R$ 24,90</span>
+              </footer>
+            </div>
+            <div class="relative w-28 h-28 shrink-0 rounded-md overflow-hidden bg-dark-surface-container-high">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrD_76tX4KiJlBpR5ZzE7IqccS_2KpS0zTZadwGQIbvjCa5n1KPcWG8YRUD5Q_19gXl0jdVpENRwzpbqo4W7jkM8plpcW_0y4qM_3u0PKeQjztd9INcTIZtEKhtqlysOE4z-UlSRC8juuB7bC83cA3j6niHvWt2d6XiSTGxvkApjrLYW3AW2NoBT4ujiuNzojkA0nUXbWsYxeOC8wgqJxUiOaCmLQajVmWDJ-vDzMN1Nowh1WbFl4aDTz3j5vtZWTpA" alt="Batata Cheddar e Bacon" class="w-full h-full object-cover" data-stitch-original-src="67b382ebb62a2b08===../../images/porcao_batata_cheddar.jpg">
+              <button type="button" aria-label="Adicionar Batata Cheddar e Bacon" class="add-btn absolute bottom-gutter-xs right-gutter-xs inline-flex items-center justify-center w-11 h-11 rounded bg-dark-primary text-dark-on-primary shadow-md transition-transform duration-state-change ease-state-change active:scale-90">
+                <span class="material-symbols-outlined text-title-lg" aria-hidden="true">add</span>
+              </button>
+            </div>
+          </article>
+
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" data-item-name="Açaí Completo 500ml" data-item-price="22.00" class="menu-card rounded-lg bg-dark-surface-container border border-dark-outline p-gutter-md flex items-stretch justify-between gap-gutter-md">
+            <div class="flex flex-col justify-between flex-1 min-w-0">
+              <header class="flex flex-col gap-gutter-xs">
+                <h3 class="font-headline text-title-lg text-dark-on-surface" data-design-text-token="title-lg">Açaí Completo 500ml</h3>
+                <p class="font-body text-body-sm text-dark-on-surface-variant" data-design-text-token="body-sm">Açaí puro batido com morango fresco, banana, granola crocante e leite condensado.</p>
+              </header>
+              <footer class="mt-gutter-sm flex items-center justify-between">
+                <span class="font-price text-price-md text-dark-primary tabular-nums" data-design-text-token="price-md">R$ 22,00</span>
+              </footer>
+            </div>
+            <div class="relative w-28 h-28 shrink-0 rounded-md overflow-hidden bg-dark-surface-container-high">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrA-HAr9e0-wOIeWwTdtQjTCMFcYNw1p_bTKG7e8Q6JR3MMBzEHEbtsXHssfh71stoZ-NQDHX3FiyJeXQPlYi0ZoDtSIogegXwb_IGsV_C_-3yudv-a8VByImKu0_ZcFQRYnQPO-3Yrm2WRFEVXvjZBfeI05dkhJ3bACqISoH8W8yi6J7ofFyACLXaES-wG7rxcPUJORq4T42nwmJM7hnqD9O6NqMFQO5OG04qlgAs7ZQNgP1UQs" alt="Açaí Completo 500ml" class="w-full h-full object-cover" data-stitch-original-src="d87db3eae4155100===../../images/acai_tigela.jpg">
+              <button type="button" aria-label="Adicionar Açaí Completo 500ml" class="add-btn absolute bottom-gutter-xs right-gutter-xs inline-flex items-center justify-center w-11 h-11 rounded bg-dark-primary text-dark-on-primary shadow-md transition-transform duration-state-change ease-state-change active:scale-90">
+                <span class="material-symbols-outlined text-title-lg" aria-hidden="true">add</span>
+              </button>
+            </div>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <!-- Toast Confirmation -->
+    <div id="toast-added" role="status" aria-live="polite" hidden class="fixed bottom-24 left-1/2 -translate-x-1/2 z-40 px-gutter-lg py-gutter-sm rounded-full bg-success text-on-success font-label text-label-md shadow-lg flex items-center gap-gutter-sm whitespace-nowrap">
+      <span class="material-symbols-outlined text-title-md" aria-hidden="true">check_circle</span>
+      <span id="toast-text" data-design-text-token="label-md">Item adicionado ao pedido</span>
+    </div>
+
+    <!-- Fixed Bottom Cart Summary Bar -->
+    <aside aria-label="Resumo do pedido" class="fixed bottom-0 left-0 right-0 z-30 bg-dark-surface-container border-t border-dark-outline">
+      <div class="max-w-md mx-auto px-page-margin py-gutter-md flex items-center justify-between gap-gutter-md">
+        <div class="flex flex-col">
+          <span id="cart-count" class="font-label text-label-md text-dark-on-surface-variant tabular-nums" data-design-text-token="label-md">2 itens no pedido</span>
+          <span id="cart-total" class="font-price text-price-md text-dark-primary tabular-nums" data-design-text-token="price-md">R$ 73,80</span>
+        </div>
+
+        <!-- COMPONENT: button-primary -->
+        <button type="button" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-sm min-h-[48px] px-gutter-xl py-gutter-sm rounded-full bg-dark-primary text-dark-on-primary font-headline text-label-lg transition-transform duration-state-change ease-state-change hover:brightness-95 active:scale-95">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">shopping_bag</span>
+          <span data-design-text-token="label-lg">Ver pedido</span>
+        </button>
+      </div>
+    </aside>
+
+  </div>
+
+  <script>
+    (function () {
+      var cartCount = 2;
+      var cartTotal = 73.80;
+      var countEl = document.getElementById('cart-count');
+      var totalEl = document.getElementById('cart-total');
+      var toastEl = document.getElementById('toast-added');
+      var toastText = document.getElementById('toast-text');
+      var toastTimer = null;
+
+      function formatBRL(val) {
+        return 'R$ ' + val.toFixed(2).replace('.', ',');
+      }
+
+      document.querySelectorAll('.add-btn').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var card = btn.closest('.menu-card');
+          var name = card.getAttribute('data-item-name');
+          var price = parseFloat(card.getAttribute('data-item-price'));
+          cartCount += 1;
+          cartTotal += price;
+          countEl.textContent = cartCount + (cartCount === 1 ? ' item no pedido' : ' itens no pedido');
+          totalEl.textContent = formatBRL(cartTotal);
+
+          toastText.textContent = name + ' adicionado';
+          toastEl.hidden = false;
+          if (toastTimer) clearTimeout(toastTimer);
+          toastTimer = setTimeout(function () { toastEl.hidden = true; }, 2000);
+        });
+      });
+
+      document.querySelectorAll('.cat-pill').forEach(function (pill) {
+        pill.addEventListener('click', function () {
+          document.querySelectorAll('.cat-pill').forEach(function (p) {
+            p.setAttribute('aria-pressed', 'false');
+            p.classList.remove('bg-dark-primary', 'text-dark-on-primary', 'font-headline');
+            p.classList.add('bg-dark-surface-container', 'border', 'border-dark-outline', 'text-dark-on-surface', 'font-label');
+          });
+          pill.setAttribute('aria-pressed', 'true');
+          pill.classList.remove('bg-dark-surface-container', 'border', 'border-dark-outline', 'text-dark-on-surface', 'font-label');
+          pill.classList.add('bg-dark-primary', 'text-dark-on-primary', 'font-headline');
+        });
+      });
+    })();
+  </script>
+
+
+</body></html>

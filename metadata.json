@@ -1,0 +1,6 @@
+{
+  "name": "SaborPro — Braseiro Burger",
+  "description": "Plataforma white-label de delivery para restaurantes, lanchonetes e marmitarias com loja do cliente e painel completo do lojista.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,200 @@
+<!DOCTYPE html><html lang="pt-BR"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Braseiro Burger — Loja Fechada &amp; Item Esgotado</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="59a897be1b31094e===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'brand-yellow': '#FFCC00',
+        'on-brand-yellow': '#14100D',
+        'brand-red': '#E01E26',
+        'on-brand-red': '#FFFFFF',
+        'whatsapp': '#22C55E',
+        'on-whatsapp': '#072B14',
+        'success': '#22C55E',
+        'on-success': '#072B14',
+        'error': '#E01E26',
+        'on-error': '#FFFFFF',
+        'light-primary': '#E01E26',
+        'light-on-primary': '#FFFFFF',
+        'light-surface': '#FFF8F0',
+        'light-on-surface': '#1F1B17',
+        'light-surface-container': '#FFFFFF',
+        'light-on-surface-container': '#1F1B17',
+        'light-surface-container-high': '#F7F3EE',
+        'light-on-surface-variant': '#645D59',
+        'light-outline': '#E5DDD5',
+        'dark-primary': '#FFCC00',
+        'dark-on-primary': '#14100D',
+        'dark-surface': '#14100D',
+        'dark-on-surface': '#FFFFFF',
+        'dark-surface-container': '#241A12',
+        'dark-on-surface-container': '#FFFFFF',
+        'dark-surface-container-high': '#2E2116',
+        'dark-on-surface-variant': '#D8C7B4',
+        'dark-outline': '#4A3A2C',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '14px',
+        'md': '16px',
+        'lg': '20px',
+        'xl': '24px',
+        '2xl': '28px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '32px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Sora"', 'sans-serif'],
+        'headline': ['"Sora"', 'sans-serif'],
+        'title': ['"Manrope"', 'sans-serif'],
+        'price': ['"Sora"', 'sans-serif'],
+        'body': ['"Manrope"', 'sans-serif'],
+        'label': ['"Manrope"', 'sans-serif'],
+        'mono': ['"Space Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '800' }],
+        'display-lg-mobile': ['28px', { lineHeight: '32px', letterSpacing: '-0.3px', fontWeight: '800' }],
+        'headline-lg': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '800' }],
+        'headline-lg-mobile': ['24px', { lineHeight: '28px', letterSpacing: '-0.2px', fontWeight: '800' }],
+        'headline-md': ['20px', { lineHeight: '26px', letterSpacing: '0.2px', fontWeight: '700' }],
+        'title-lg': ['18px', { lineHeight: '24px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '22px', fontWeight: '700' }],
+        'price-lg': ['22px', { lineHeight: '26px', fontWeight: '800' }],
+        'price-md': ['18px', { lineHeight: '22px', fontWeight: '800' }],
+        'body-md': ['14px', { lineHeight: '20px', fontWeight: '500' }],
+        'body-sm': ['13px', { lineHeight: '18px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', fontWeight: '700' }],
+        'label-md': ['12px', { lineHeight: '16px', fontWeight: '700' }],
+        'label-sm': ['11px', { lineHeight: '14px', fontWeight: '600' }],
+        'mono-md': ['13px', { lineHeight: '18px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '250ms',
+        'surface-exit': '180ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&amp;family=Sora:wght@700;800&amp;family=Space+Mono:wght@400;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-dark-surface text-dark-on-surface font-body antialiased">
+  <div class="min-h-screen max-w-md mx-auto bg-dark-surface flex flex-col pb-24">
+
+    <!-- Header with Closed Badge -->
+    <header class="px-page-margin pt-gutter-lg pb-gutter-md border-b border-dark-outline flex items-center justify-between gap-gutter-md">
+      <div class="flex items-center gap-gutter-sm">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrBbVvqvGSAm3lPEGQNVbEYB2IP0L0pQ6rhwVVneuSGX5js9s4QN3tsASits0pJhZMmokzUnYuhw3Q19V0bZZs29YlfgBofGldzCtzjXCYGz48sJZhUpdmyCvNvyjKV3NJ5g1-LJcKEtz4uG6AWrB9IHk4NAj-quN8QNhVZEkwi-un3ZG8fERpX97sECsrcKHH6S2h26dAAV4nRcKTLqRIeK_IUo0lghS-woAD8yuIgksMKdLY1YKXqU" alt="Braseiro Burger" class="w-11 h-11 rounded-full object-cover border border-dark-outline shrink-0" data-stitch-original-src="d6c667d3f635102e===../../images/logo_braseiro.jpg">
+        <div>
+          <h1 class="font-headline text-title-md text-dark-on-surface" data-design-text-token="title-md">Braseiro Burger</h1>
+          <p class="font-body text-label-sm text-dark-on-surface-variant" data-design-text-token="label-sm">Abre hoje às 18:00</p>
+        </div>
+      </div>
+
+      <!-- Closed Badge -->
+      <span class="inline-flex items-center gap-gutter-xs min-h-8 px-gutter-md py-gutter-xs rounded-full bg-error text-on-error font-headline text-label-md shrink-0" data-design-text-token="label-md">
+        <span class="material-symbols-outlined text-body-md" aria-hidden="true">schedule</span>
+        <span>Fechado</span>
+      </span>
+    </header>
+
+    <main class="px-page-margin pt-gutter-lg flex flex-col gap-gutter-xl">
+
+      <!-- Store Closed Notice Card -->
+      <section class="rounded-xl bg-dark-surface-container border border-dark-outline p-gutter-lg flex flex-col gap-gutter-md">
+        <div class="flex items-start gap-gutter-md">
+          <span class="material-symbols-outlined text-error text-headline-md shrink-0" aria-hidden="true">store_mall_directory</span>
+          <div>
+            <h2 class="font-headline text-title-lg text-dark-on-surface" data-design-text-token="title-lg">Loja fechada no momento</h2>
+            <p class="font-body text-body-sm text-dark-on-surface-variant mt-gutter-xs" data-design-text-token="body-sm">
+              Nosso horário de atendimento é de segunda a domingo, das 18:00 às 23:30. Você pode consultar o cardápio e voltar no horário de abertura.
+            </p>
+          </div>
+        </div>
+
+        <button type="button" disabled class="w-full min-h-[48px] px-gutter-xl rounded-full bg-dark-surface-container-high border border-dark-outline text-dark-on-surface-variant font-headline text-label-lg opacity-60 cursor-not-allowed" data-design-text-token="label-lg">
+          Pedidos indisponíveis • Abre às 18:00
+        </button>
+      </section>
+
+      <!-- Sold Out Item State -->
+      <section class="flex flex-col gap-gutter-md">
+        <div class="flex items-baseline justify-between">
+          <h2 class="font-headline text-headline-md uppercase tracking-wide text-dark-on-surface" data-design-text-token="headline-md">Item esgotado</h2>
+          <span class="font-label text-label-sm text-dark-on-surface-variant" data-design-text-token="label-sm">Estado pausado</span>
+        </div>
+
+        <article class="rounded-lg bg-dark-surface-container border border-dark-outline p-gutter-md flex items-stretch justify-between gap-gutter-md">
+          <div class="flex flex-col justify-between flex-1 min-w-0">
+            <header class="flex flex-col gap-gutter-xs">
+              <div class="flex items-center gap-gutter-sm">
+                <h3 class="font-headline text-title-lg text-dark-on-surface-variant" data-design-text-token="title-lg">Costela BBQ Artesanal</h3>
+              </div>
+              <p class="font-body text-body-sm text-dark-on-surface-variant" data-design-text-token="body-sm">Costela bovina desfiada 8h, barbecue rústico e cebola crispy.</p>
+            </header>
+            <footer class="mt-gutter-sm flex items-center gap-gutter-sm">
+              <span class="px-gutter-md py-gutter-xs rounded-full bg-error text-on-error font-headline text-label-sm" data-design-text-token="label-sm">Esgotado</span>
+              <span class="font-price text-body-md text-dark-on-surface-variant line-through tabular-nums" data-design-text-token="body-md">R$ 39,90</span>
+            </footer>
+          </div>
+          <div class="relative w-28 h-28 shrink-0 rounded-md overflow-hidden bg-dark-surface-container-high">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrD6fNXV5Hx-vqaQUlV_BP0fWt6Rb5m8smfrEo3tldHvRBSu3UCZW3Hna4Li8hQZ4fz4i1ulTmG4jLdj8U01fxevKrxYBeq9O29yhHKpy8B0Bjn-b0H6w-hC9_hF_9qYsgSDx8b3f8tLPDemUUey2wYeUvJdeHn3InnMu65BP1p_jWbN92r9Sf0dyvhp7CBiIgayjp28qhJGHi_ONtPdMeg3FIm5ewfSabGKz244B5FYSlNsbdpLkfHEHPvtwdI" alt="Costela BBQ Artesanal esgotado" class="w-full h-full object-cover grayscale opacity-50" data-stitch-original-src="40e9da8eaf855227===../../images/burger_costela_bbq.jpg">
+          </div>
+        </article>
+      </section>
+
+      <!-- Empty Search Result State -->
+      <section class="rounded-xl bg-dark-surface-container border border-dark-outline p-gutter-lg flex flex-col items-center text-center gap-gutter-sm">
+        <span class="material-symbols-outlined text-headline-lg text-dark-on-surface-variant" aria-hidden="true">search_off</span>
+        <h2 class="font-headline text-title-md text-dark-on-surface" data-design-text-token="title-md">Nenhum item encontrado para &#34;Pizza&#34;</h2>
+        <p class="font-body text-body-sm text-dark-on-surface-variant" data-design-text-token="body-sm">Tente buscar por hambúrguer, combo, batata ou açaí.</p>
+      </section>
+
+    </main>
+
+    <!-- Bottom Bar -->
+    <nav aria-label="Contato rápido" class="fixed bottom-0 left-0 right-0 z-30 bg-dark-surface-container border-t border-dark-outline">
+      <div class="max-w-md mx-auto px-page-margin py-gutter-md flex items-center justify-between gap-gutter-md">
+        <a href="../loja-home/HomeDaLoja.html" class="flex-1 inline-flex items-center justify-center gap-gutter-sm min-h-[44px] px-gutter-lg rounded-full bg-whatsapp text-on-whatsapp font-headline text-label-lg" data-design-text-token="label-lg">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">chat</span>
+          <span>Falar no WhatsApp</span>
+        </a>
+      </div>
+    </nav>
+
+  </div>
+
+
+</body></html>

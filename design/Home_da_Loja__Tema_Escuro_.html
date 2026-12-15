@@ -1,0 +1,224 @@
+<!DOCTYPE html><html lang="pt-BR"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Braseiro Burger — Home</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="59a897be1b31094e===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'brand-yellow': '#FFCC00',
+        'on-brand-yellow': '#14100D',
+        'brand-red': '#E01E26',
+        'on-brand-red': '#FFFFFF',
+        'whatsapp': '#22C55E',
+        'on-whatsapp': '#072B14',
+        'success': '#22C55E',
+        'on-success': '#072B14',
+        'error': '#E01E26',
+        'on-error': '#FFFFFF',
+        'light-primary': '#E01E26',
+        'light-on-primary': '#FFFFFF',
+        'light-surface': '#FFF8F0',
+        'light-on-surface': '#1F1B17',
+        'light-surface-container': '#FFFFFF',
+        'light-on-surface-container': '#1F1B17',
+        'light-surface-container-high': '#F7F3EE',
+        'light-on-surface-variant': '#645D59',
+        'light-outline': '#E5DDD5',
+        'dark-primary': '#FFCC00',
+        'dark-on-primary': '#14100D',
+        'dark-surface': '#14100D',
+        'dark-on-surface': '#FFFFFF',
+        'dark-surface-container': '#241A12',
+        'dark-on-surface-container': '#FFFFFF',
+        'dark-surface-container-high': '#2E2116',
+        'dark-on-surface-variant': '#D8C7B4',
+        'dark-outline': '#4A3A2C',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '14px',
+        'md': '16px',
+        'lg': '20px',
+        'xl': '24px',
+        '2xl': '28px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '32px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Sora"', 'sans-serif'],
+        'headline': ['"Sora"', 'sans-serif'],
+        'title': ['"Manrope"', 'sans-serif'],
+        'price': ['"Sora"', 'sans-serif'],
+        'body': ['"Manrope"', 'sans-serif'],
+        'label': ['"Manrope"', 'sans-serif'],
+        'mono': ['"Space Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '800' }],
+        'display-lg-mobile': ['28px', { lineHeight: '32px', letterSpacing: '-0.3px', fontWeight: '800' }],
+        'headline-lg': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '800' }],
+        'headline-lg-mobile': ['24px', { lineHeight: '28px', letterSpacing: '-0.2px', fontWeight: '800' }],
+        'headline-md': ['20px', { lineHeight: '26px', letterSpacing: '0.2px', fontWeight: '700' }],
+        'title-lg': ['18px', { lineHeight: '24px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '22px', fontWeight: '700' }],
+        'price-lg': ['22px', { lineHeight: '26px', fontWeight: '800' }],
+        'price-md': ['18px', { lineHeight: '22px', fontWeight: '800' }],
+        'body-md': ['14px', { lineHeight: '20px', fontWeight: '500' }],
+        'body-sm': ['13px', { lineHeight: '18px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', fontWeight: '700' }],
+        'label-md': ['12px', { lineHeight: '16px', fontWeight: '700' }],
+        'label-sm': ['11px', { lineHeight: '14px', fontWeight: '600' }],
+        'mono-md': ['13px', { lineHeight: '18px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '250ms',
+        'surface-exit': '180ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&amp;family=Sora:wght@700;800&amp;family=Space+Mono:wght@400;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+    @media (prefers-reduced-motion: reduce) {
+      .animate-pulse { animation: none; }
+    }
+  </style>
+</head>
+<body class="bg-dark-surface text-dark-on-surface font-body antialiased">
+  <div class="min-h-screen max-w-md mx-auto bg-dark-surface flex flex-col justify-between pb-24">
+
+    <!-- Top Header -->
+    <header class="px-page-margin pt-gutter-lg pb-gutter-sm flex items-center justify-between gap-gutter-md">
+      <div class="flex items-center gap-gutter-md">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrBbVvqvGSAm3lPEGQNVbEYB2IP0L0pQ6rhwVVneuSGX5js9s4QN3tsASits0pJhZMmokzUnYuhw3Q19V0bZZs29YlfgBofGldzCtzjXCYGz48sJZhUpdmyCvNvyjKV3NJ5g1-LJcKEtz4uG6AWrB9IHk4NAj-quN8QNhVZEkwi-un3ZG8fERpX97sECsrcKHH6S2h26dAAV4nRcKTLqRIeK_IUo0lghS-woAD8yuIgksMKdLY1YKXqU" alt="Logo Braseiro Burger" class="w-12 h-12 rounded-full object-cover border-2 border-brand-yellow shrink-0" data-stitch-original-src="d6c667d3f635102e===../../images/logo_braseiro.jpg">
+        <div>
+          <span class="font-headline text-title-lg text-dark-on-surface block" data-design-text-token="title-lg">Braseiro Burger</span>
+          <span class="font-body text-body-sm text-dark-on-surface-variant block" data-design-text-token="body-sm">Na brasa desde 2019</span>
+        </div>
+      </div>
+
+      <!-- COMPONENT: chip-with-icon -->
+      <div data-component-id="chip-with-icon" data-component-type="chip" data-component-variant="with-icon" class="inline-flex items-center gap-gutter-sm min-h-[36px] px-gutter-md py-gutter-xs rounded-full bg-dark-surface-container border border-dark-outline text-dark-on-surface font-label text-label-md shrink-0">
+        <span class="w-2.5 h-2.5 rounded-full bg-success animate-pulse inline-block" aria-hidden="true"></span>
+        <span data-design-text-token="label-md">Aberto</span>
+      </div>
+    </header>
+
+    <!-- Main Hero & Actions -->
+    <main class="px-page-margin flex flex-col gap-gutter-lg flex-1">
+      <!-- Hero Burger Card -->
+      <section class="relative rounded-2xl overflow-hidden bg-dark-surface-container border border-dark-outline">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrDu9crf4lcPNjcX85Oj1tHEJrGL2rZK_xwaevY5HSFaOldh2bcIyANd1fsMZbHtWSNpj8ef-HsmhKpg_4otRyucj-mU4nb-8XXFTo5xPcw3QF4z6PO0IUqetRpmzTrWJuvMQiYDq1D4FKWtAYUpYWv2emr8-bOt4iCFd79_TJ3Z891ARyVEqpmiWmARf9OyagRVfkEsBfGvy2_kva82YiXThj0NyXtOF4jkIPEfZ9U1i1KqBJm_wp6C4BEgLWPr" alt="Hambúrguer artesanal duplo na brasa com cheddar derretido e bacon" class="w-full h-80 object-cover" data-stitch-original-src="4e063469edabd450===../../images/hero_burger_layered.jpg">
+        <div class="p-gutter-lg flex flex-col gap-gutter-sm bg-dark-surface-container">
+          <h1 class="font-display text-display-lg-mobile uppercase tracking-tight text-dark-on-surface text-balance" data-design-text-token="display-lg-mobile">
+            SMASH NA BRASA QUENTINHO EM MINUTOS
+          </h1>
+          <p class="font-body text-body-md text-dark-on-surface-variant text-pretty" data-design-text-token="body-md">
+            Hambúrgueres Artesanais • Combos • Porções • Açaí
+          </p>
+        </div>
+      </section>
+
+      <!-- Primary & Secondary CTA Buttons -->
+      <section class="grid grid-cols-1 gap-gutter-md">
+        <!-- COMPONENT: button-primary -->
+        <a href="../loja-cardapio/CardapioDaLoja.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-sm min-h-[52px] px-gutter-xl py-gutter-md rounded-full bg-dark-primary text-dark-on-primary font-headline text-label-lg transition-transform duration-state-change ease-state-change hover:brightness-95 active:scale-95 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-yellow">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">restaurant_menu</span>
+          <span data-design-text-token="label-lg">Ver cardápio</span>
+        </a>
+
+        <a href="#whatsapp" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-gutter-sm min-h-[48px] px-gutter-xl py-gutter-md rounded-full bg-dark-surface-container-high border border-dark-outline text-dark-on-surface font-headline text-label-lg transition-colors duration-state-change ease-state-change hover:bg-dark-surface-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-yellow">
+          <span class="material-symbols-outlined text-success text-title-lg" aria-hidden="true">chat</span>
+          <span data-design-text-token="label-lg">Pedir pelo WhatsApp</span>
+        </a>
+      </section>
+
+      <!-- Delivery & Pickup Info Cards -->
+      <section class="grid grid-cols-2 gap-gutter-md items-stretch">
+        <!-- COMPONENT: card-elevated -->
+        <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full rounded-lg bg-dark-surface-container border border-dark-outline p-gutter-md flex flex-col justify-between gap-gutter-xs">
+          <header class="flex items-center gap-gutter-sm">
+            <span class="material-symbols-outlined text-dark-primary" aria-hidden="true">two_wheeler</span>
+            <h2 class="font-title text-title-md text-dark-on-surface" data-design-text-token="title-md">Entrega</h2>
+          </header>
+          <div>
+            <p class="font-body text-body-sm text-dark-on-surface-variant tabular-nums" data-design-text-token="body-sm">30–45 min</p>
+            <p class="font-price text-label-md text-dark-primary tabular-nums mt-gutter-xs" data-design-text-token="label-md">Taxa R$ 6,00</p>
+          </div>
+        </article>
+
+        <!-- COMPONENT: card-elevated -->
+        <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full rounded-lg bg-dark-surface-container border border-dark-outline p-gutter-md flex flex-col justify-between gap-gutter-xs">
+          <header class="flex items-center gap-gutter-sm">
+            <span class="material-symbols-outlined text-dark-primary" aria-hidden="true">storefront</span>
+            <h2 class="font-title text-title-md text-dark-on-surface" data-design-text-token="title-md">Retirada</h2>
+          </header>
+          <div>
+            <p class="font-body text-body-sm text-dark-on-surface-variant tabular-nums" data-design-text-token="body-sm">15–20 min</p>
+            <p class="font-price text-label-md text-success tabular-nums mt-gutter-xs" data-design-text-token="label-md">Grátis no balcão</p>
+          </div>
+        </article>
+      </section>
+
+      <!-- Store Hours & Location -->
+      <section class="rounded-lg bg-dark-surface-container border border-dark-outline p-gutter-md flex items-center justify-between gap-gutter-md">
+        <div class="flex items-center gap-gutter-md">
+          <span class="material-symbols-outlined text-dark-on-surface-variant" aria-hidden="true">schedule</span>
+          <div>
+            <p class="font-title text-label-lg text-dark-on-surface" data-design-text-token="label-lg">Hoje até 23:30</p>
+            <p class="font-body text-body-sm text-dark-on-surface-variant" data-design-text-token="body-sm">Rua das Palmeiras, 412 • Centro</p>
+          </div>
+        </div>
+        <span class="font-label text-label-md text-dark-primary tabular-nums shrink-0" data-design-text-token="label-md">Mín. R$ 20</span>
+      </section>
+    </main>
+
+    <!-- Fixed Bottom Action Bar (WhatsApp + Ligar) -->
+    <nav aria-label="Contato rápido" class="fixed bottom-0 left-0 right-0 z-30 bg-dark-surface-container border-t border-dark-outline">
+      <div class="max-w-md mx-auto px-page-margin py-gutter-md grid grid-cols-2 gap-gutter-md">
+        <!-- COMPONENT: button-with-icon -->
+        <a href="https://wa.me/5511999990128" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-gutter-sm min-h-[44px] px-gutter-lg py-gutter-sm rounded-full bg-whatsapp text-on-whatsapp font-headline text-label-lg transition-transform duration-state-change ease-state-change active:scale-95">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">chat</span>
+          <span data-design-text-token="label-lg">WhatsApp</span>
+        </a>
+
+        <a href="tel:+551133445566" class="inline-flex items-center justify-center gap-gutter-sm min-h-[44px] px-gutter-lg py-gutter-sm rounded-full bg-dark-surface-container-high border border-dark-outline text-dark-on-surface font-headline text-label-lg transition-transform duration-state-change ease-state-change active:scale-95">
+          <span class="material-symbols-outlined text-dark-primary text-title-lg" aria-hidden="true">call</span>
+          <span data-design-text-token="label-lg">Ligar</span>
+        </a>
+      </div>
+    </nav>
+
+  </div>
+
+
+</body></html>

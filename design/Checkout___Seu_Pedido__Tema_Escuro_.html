@@ -1,0 +1,425 @@
+<!DOCTYPE html><html lang="pt-BR"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Braseiro Burger — Seu Pedido</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="59a897be1b31094e===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'brand-yellow': '#FFCC00',
+        'on-brand-yellow': '#14100D',
+        'brand-red': '#E01E26',
+        'on-brand-red': '#FFFFFF',
+        'whatsapp': '#22C55E',
+        'on-whatsapp': '#072B14',
+        'success': '#22C55E',
+        'on-success': '#072B14',
+        'error': '#E01E26',
+        'on-error': '#FFFFFF',
+        'light-primary': '#E01E26',
+        'light-on-primary': '#FFFFFF',
+        'light-surface': '#FFF8F0',
+        'light-on-surface': '#1F1B17',
+        'light-surface-container': '#FFFFFF',
+        'light-on-surface-container': '#1F1B17',
+        'light-surface-container-high': '#F7F3EE',
+        'light-on-surface-variant': '#645D59',
+        'light-outline': '#E5DDD5',
+        'dark-primary': '#FFCC00',
+        'dark-on-primary': '#14100D',
+        'dark-surface': '#14100D',
+        'dark-on-surface': '#FFFFFF',
+        'dark-surface-container': '#241A12',
+        'dark-on-surface-container': '#FFFFFF',
+        'dark-surface-container-high': '#2E2116',
+        'dark-on-surface-variant': '#D8C7B4',
+        'dark-outline': '#4A3A2C',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '14px',
+        'md': '16px',
+        'lg': '20px',
+        'xl': '24px',
+        '2xl': '28px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '32px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Sora"', 'sans-serif'],
+        'headline': ['"Sora"', 'sans-serif'],
+        'title': ['"Manrope"', 'sans-serif'],
+        'price': ['"Sora"', 'sans-serif'],
+        'body': ['"Manrope"', 'sans-serif'],
+        'label': ['"Manrope"', 'sans-serif'],
+        'mono': ['"Space Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '800' }],
+        'display-lg-mobile': ['28px', { lineHeight: '32px', letterSpacing: '-0.3px', fontWeight: '800' }],
+        'headline-lg': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '800' }],
+        'headline-lg-mobile': ['24px', { lineHeight: '28px', letterSpacing: '-0.2px', fontWeight: '800' }],
+        'headline-md': ['20px', { lineHeight: '26px', letterSpacing: '0.2px', fontWeight: '700' }],
+        'title-lg': ['18px', { lineHeight: '24px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '22px', fontWeight: '700' }],
+        'price-lg': ['22px', { lineHeight: '26px', fontWeight: '800' }],
+        'price-md': ['18px', { lineHeight: '22px', fontWeight: '800' }],
+        'body-md': ['14px', { lineHeight: '20px', fontWeight: '500' }],
+        'body-sm': ['13px', { lineHeight: '18px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', fontWeight: '700' }],
+        'label-md': ['12px', { lineHeight: '16px', fontWeight: '700' }],
+        'label-sm': ['11px', { lineHeight: '14px', fontWeight: '600' }],
+        'mono-md': ['13px', { lineHeight: '18px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '250ms',
+        'surface-exit': '180ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&amp;family=Sora:wght@700;800&amp;family=Space+Mono:wght@400;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-dark-surface text-dark-on-surface font-body antialiased">
+  <div class="min-h-screen max-w-md mx-auto bg-dark-surface flex flex-col pb-28">
+
+    <!-- Header -->
+    <header class="sticky top-0 z-20 bg-dark-surface border-b border-dark-outline px-page-margin py-gutter-md flex items-center justify-between gap-gutter-md">
+      <div class="flex items-center gap-gutter-md">
+        <a href="../loja-cardapio/CardapioDaLoja.html" aria-label="Voltar para o cardápio" class="inline-flex items-center justify-center w-11 h-11 rounded-full bg-dark-surface-container border border-dark-outline text-dark-on-surface">
+          <span class="material-symbols-outlined" aria-hidden="true">arrow_back</span>
+        </a>
+        <div>
+          <h1 class="font-headline text-headline-lg-mobile text-dark-on-surface" data-design-text-token="headline-lg-mobile">Seu pedido</h1>
+          <p class="font-body text-body-sm text-dark-on-surface-variant" data-design-text-token="body-sm">Braseiro Burger • Sem cadastro</p>
+        </div>
+      </div>
+
+      <span class="px-gutter-md py-gutter-xs rounded-full bg-dark-surface-container border border-dark-outline font-mono text-mono-md text-dark-primary tabular-nums" data-design-text-token="mono-md">
+        #128
+      </span>
+    </header>
+
+    <main class="px-page-margin pt-gutter-lg flex flex-col gap-gutter-xl">
+
+      <!-- Cart Items Section -->
+      <section class="flex flex-col gap-gutter-md">
+        <div class="flex items-center justify-between">
+          <h2 class="font-headline text-title-lg uppercase tracking-wide text-dark-on-surface" data-design-text-token="title-lg">Itens do pedido</h2>
+          <a href="../loja-cardapio/CardapioDaLoja.html" class="font-label text-label-md text-dark-primary hover:underline" data-design-text-token="label-md">
+            + Adicionar mais itens
+          </a>
+        </div>
+
+        <div id="cart-items-list" class="flex flex-col gap-gutter-md">
+          <!-- Item 1 with addons -->
+          <article class="cart-item rounded-lg bg-dark-surface-container border border-dark-outline p-gutter-md flex flex-col gap-gutter-sm" data-unit-price="46.40">
+            <div class="flex items-start justify-between gap-gutter-md">
+              <div class="flex-1 min-w-0">
+                <h3 class="font-headline text-title-md text-dark-on-surface" data-design-text-token="title-md">Braseiro Duplo Bacon</h3>
+                <p class="font-body text-body-sm text-dark-on-surface-variant mt-gutter-xs" data-design-text-token="body-sm">
+                  + Bacon extra crocante (R$ 5,00)<br>
+                  + Cheddar cremoso extra (R$ 4,50)
+                </p>
+              </div>
+              <span class="item-subtotal font-price text-price-md text-dark-primary tabular-nums shrink-0" data-design-text-token="price-md">R$ 46,40</span>
+            </div>
+
+            <div class="flex items-center justify-between pt-gutter-xs border-t border-dark-outline">
+              <button type="button" class="remove-item inline-flex items-center gap-gutter-xs min-h-[44px] px-gutter-sm text-dark-on-surface-variant hover:text-dark-on-surface font-label text-label-md">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">delete</span>
+                <span data-design-text-token="label-md">Remover</span>
+              </button>
+
+              <div class="inline-flex items-center gap-gutter-sm rounded-full bg-dark-surface border border-dark-outline p-gutter-xs">
+                <button type="button" aria-label="Diminuir quantidade" class="item-minus inline-flex items-center justify-center w-10 h-10 rounded-full bg-dark-surface-container-high text-dark-on-surface">
+                  <span class="material-symbols-outlined text-body-md" aria-hidden="true">remove</span>
+                </button>
+                <span class="item-qty font-headline text-label-lg text-dark-on-surface px-gutter-xs tabular-nums" data-design-text-token="label-lg">1</span>
+                <button type="button" aria-label="Aumentar quantidade" class="item-plus inline-flex items-center justify-center w-10 h-10 rounded-full bg-dark-surface-container-high text-dark-on-surface">
+                  <span class="material-symbols-outlined text-body-md" aria-hidden="true">add</span>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Item 2 -->
+          <article class="cart-item rounded-lg bg-dark-surface-container border border-dark-outline p-gutter-md flex flex-col gap-gutter-sm" data-unit-price="27.90">
+            <div class="flex items-start justify-between gap-gutter-md">
+              <div class="flex-1 min-w-0">
+                <h3 class="font-headline text-title-md text-dark-on-surface" data-design-text-token="title-md">Smash Clássico Americano</h3>
+                <p class="font-body text-body-sm text-dark-on-surface-variant mt-gutter-xs" data-design-text-token="body-sm">Sem adicionais</p>
+              </div>
+              <span class="item-subtotal font-price text-price-md text-dark-primary tabular-nums shrink-0" data-design-text-token="price-md">R$ 27,90</span>
+            </div>
+
+            <div class="flex items-center justify-between pt-gutter-xs border-t border-dark-outline">
+              <button type="button" class="remove-item inline-flex items-center gap-gutter-xs min-h-[44px] px-gutter-sm text-dark-on-surface-variant hover:text-dark-on-surface font-label text-label-md">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">delete</span>
+                <span data-design-text-token="label-md">Remover</span>
+              </button>
+
+              <div class="inline-flex items-center gap-gutter-sm rounded-full bg-dark-surface border border-dark-outline p-gutter-xs">
+                <button type="button" aria-label="Diminuir quantidade" class="item-minus inline-flex items-center justify-center w-10 h-10 rounded-full bg-dark-surface-container-high text-dark-on-surface">
+                  <span class="material-symbols-outlined text-body-md" aria-hidden="true">remove</span>
+                </button>
+                <span class="item-qty font-headline text-label-lg text-dark-on-surface px-gutter-xs tabular-nums" data-design-text-token="label-lg">1</span>
+                <button type="button" aria-label="Aumentar quantidade" class="item-plus inline-flex items-center justify-center w-10 h-10 rounded-full bg-dark-surface-container-high text-dark-on-surface">
+                  <span class="material-symbols-outlined text-body-md" aria-hidden="true">add</span>
+                </button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- Delivery vs Pickup Cards -->
+      <section class="flex flex-col gap-gutter-md">
+        <h2 class="font-headline text-title-lg uppercase tracking-wide text-dark-on-surface" data-design-text-token="title-lg">Como quer receber?</h2>
+        <div class="grid grid-cols-2 gap-gutter-md items-stretch">
+          <button type="button" id="opt-delivery" data-fee="6.00" aria-pressed="true" class="fulfillment-card h-full text-left rounded-lg bg-dark-surface-container-high border-2 border-dark-primary p-gutter-md flex flex-col justify-between gap-gutter-sm">
+            <div class="flex items-center justify-between w-full">
+              <span class="material-symbols-outlined text-dark-primary" aria-hidden="true">two_wheeler</span>
+              <span class="material-symbols-outlined text-dark-primary check-icon" aria-hidden="true">check_circle</span>
+            </div>
+            <div>
+              <span class="font-headline text-title-md text-dark-on-surface block" data-design-text-token="title-md">Entrega</span>
+              <span class="font-body text-body-sm text-dark-on-surface-variant block tabular-nums" data-design-text-token="body-sm">30–45 min • R$ 6,00</span>
+            </div>
+          </button>
+
+          <button type="button" id="opt-pickup" data-fee="0.00" aria-pressed="false" class="fulfillment-card h-full text-left rounded-lg bg-dark-surface-container border border-dark-outline p-gutter-md flex flex-col justify-between gap-gutter-sm">
+            <div class="flex items-center justify-between w-full">
+              <span class="material-symbols-outlined text-dark-on-surface-variant" aria-hidden="true">storefront</span>
+              <span class="material-symbols-outlined text-dark-on-surface-variant check-icon hidden" aria-hidden="true">check_circle</span>
+            </div>
+            <div>
+              <span class="font-headline text-title-md text-dark-on-surface block" data-design-text-token="title-md">Retirar no balcão</span>
+              <span class="font-body text-body-sm text-success block tabular-nums" data-design-text-token="body-sm">15–20 min • Grátis</span>
+            </div>
+          </button>
+        </div>
+      </section>
+
+      <!-- Brazilian Customer Form (No Login Required) -->
+      <section class="flex flex-col gap-gutter-md">
+        <h2 class="font-headline text-title-lg uppercase tracking-wide text-dark-on-surface" data-design-text-token="title-lg">Seus dados</h2>
+
+        <div class="flex flex-col gap-gutter-md">
+          <div class="flex flex-col gap-gutter-xs">
+            <label for="cust-name" class="font-label text-label-md text-dark-on-surface-variant" data-design-text-token="label-md">Seu nome</label>
+            <input id="cust-name" type="text" value="Mariana Oliveira" placeholder="Nome completo" class="w-full min-h-[48px] rounded-lg bg-dark-surface-container border border-dark-outline px-gutter-md text-dark-on-surface placeholder-dark-on-surface-variant font-body text-body-md focus:border-dark-primary focus:ring-brand-yellow">
+          </div>
+
+          <div class="flex flex-col gap-gutter-xs">
+            <label for="cust-whatsapp" class="font-label text-label-md text-dark-on-surface-variant" data-design-text-token="label-md">WhatsApp</label>
+            <input id="cust-whatsapp" type="tel" value="(11) 98765-4321" placeholder="(11) 99999-9999" class="w-full min-h-[48px] rounded-lg bg-dark-surface-container border border-dark-outline px-gutter-md text-dark-on-surface placeholder-dark-on-surface-variant font-body text-body-md tabular-nums focus:border-dark-primary focus:ring-brand-yellow">
+          </div>
+
+          <div id="address-fields" class="flex flex-col gap-gutter-md">
+            <div class="flex flex-col gap-gutter-xs">
+              <label for="cust-neighborhood" class="font-label text-label-md text-dark-on-surface-variant" data-design-text-token="label-md">Bairro</label>
+              <input id="cust-neighborhood" type="text" value="Jardim Paulista" placeholder="Ex.: Centro" class="w-full min-h-[48px] rounded-lg bg-dark-surface-container border border-dark-outline px-gutter-md text-dark-on-surface placeholder-dark-on-surface-variant font-body text-body-md focus:border-dark-primary focus:ring-brand-yellow">
+            </div>
+
+            <div class="grid grid-cols-1 gap-gutter-md">
+              <div class="flex flex-col gap-gutter-xs">
+                <label for="cust-street" class="font-label text-label-md text-dark-on-surface-variant" data-design-text-token="label-md">Rua e número</label>
+                <input id="cust-street" type="text" value="Rua das Acácias, 245" placeholder="Rua, avenida e número" class="w-full min-h-[48px] rounded-lg bg-dark-surface-container border border-dark-outline px-gutter-md text-dark-on-surface placeholder-dark-on-surface-variant font-body text-body-md focus:border-dark-primary focus:ring-brand-yellow">
+              </div>
+
+              <div class="flex flex-col gap-gutter-xs">
+                <label for="cust-comp" class="font-label text-label-md text-dark-on-surface-variant" data-design-text-token="label-md">Complemento (opcional)</label>
+                <input id="cust-comp" type="text" value="Apto 32, Bloco B" placeholder="Apto, bloco, referência" class="w-full min-h-[48px] rounded-lg bg-dark-surface-container border border-dark-outline px-gutter-md text-dark-on-surface placeholder-dark-on-surface-variant font-body text-body-md focus:border-dark-primary focus:ring-brand-yellow">
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Payment Method -->
+      <section class="flex flex-col gap-gutter-md">
+        <h2 class="font-headline text-title-lg uppercase tracking-wide text-dark-on-surface" data-design-text-token="title-lg">Forma de pagamento</h2>
+        <div class="grid grid-cols-3 gap-gutter-sm">
+          <button type="button" aria-pressed="true" class="pay-opt min-h-[48px] rounded-lg bg-dark-primary text-dark-on-primary font-headline text-label-md px-gutter-sm flex items-center justify-center gap-gutter-xs">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">qr_code_2</span>
+            <span data-design-text-token="label-md">Pix</span>
+          </button>
+          <button type="button" aria-pressed="false" class="pay-opt min-h-[48px] rounded-lg bg-dark-surface-container border border-dark-outline text-dark-on-surface font-label text-label-md px-gutter-sm flex items-center justify-center gap-gutter-xs">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">credit_card</span>
+            <span data-design-text-token="label-md">Cartão</span>
+          </button>
+          <button type="button" aria-pressed="false" class="pay-opt min-h-[48px] rounded-lg bg-dark-surface-container border border-dark-outline text-dark-on-surface font-label text-label-md px-gutter-sm flex items-center justify-center gap-gutter-xs">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">payments</span>
+            <span data-design-text-token="label-md">Dinheiro</span>
+          </button>
+        </div>
+      </section>
+
+      <!-- Order Summary -->
+      <section class="rounded-lg bg-dark-surface-container border border-dark-outline p-gutter-lg flex flex-col gap-gutter-sm">
+        <div class="flex items-center justify-between">
+          <span class="font-body text-body-md text-dark-on-surface-variant" data-design-text-token="body-md">Subtotal</span>
+          <span id="summary-subtotal" class="font-body text-body-md text-dark-on-surface tabular-nums" data-design-text-token="body-md">R$ 74,30</span>
+        </div>
+        <div class="flex items-center justify-between">
+          <span class="font-body text-body-md text-dark-on-surface-variant" data-design-text-token="body-md">Taxa de entrega</span>
+          <span id="summary-fee" class="font-body text-body-md text-dark-on-surface tabular-nums" data-design-text-token="body-md">R$ 6,00</span>
+        </div>
+        <div class="border-t border-dark-outline pt-gutter-sm mt-gutter-xs flex items-center justify-between">
+          <span class="font-headline text-title-lg text-dark-on-surface" data-design-text-token="title-lg">Total</span>
+          <span id="summary-total" class="font-price text-price-lg text-dark-primary tabular-nums" data-design-text-token="price-lg">R$ 80,30</span>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Confirmation Banner (hidden until submitted) -->
+    <div id="order-sent-banner" role="status" hidden class="fixed inset-x-0 bottom-24 z-40 max-w-md mx-auto px-page-margin">
+      <div class="rounded-lg bg-success text-on-success p-gutter-md shadow-lg flex items-center gap-gutter-md">
+        <span class="material-symbols-outlined text-headline-md" aria-hidden="true">check_circle</span>
+        <div>
+          <p class="font-headline text-label-lg" data-design-text-token="label-lg">Pedido #128 enviado ao WhatsApp e à cozinha!</p>
+          <p class="font-body text-body-sm" data-design-text-token="body-sm">Previsão de entrega: 30–45 min.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Fixed Bottom Submit CTA -->
+    <aside aria-label="Finalizar pedido" class="fixed bottom-0 left-0 right-0 z-30 bg-dark-surface-container border-t border-dark-outline">
+      <div class="max-w-md mx-auto px-page-margin py-gutter-md">
+        <!-- COMPONENT: button-primary -->
+        <button id="submit-order-btn" type="button" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="w-full inline-flex items-center justify-center gap-gutter-sm min-h-[52px] px-gutter-xl py-gutter-sm rounded-full bg-dark-primary text-dark-on-primary font-headline text-label-lg tabular-nums transition-transform duration-state-change ease-state-change hover:brightness-95 active:scale-95">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">send</span>
+          <span id="submit-btn-label" data-design-text-token="label-lg">Enviar pedido • R$ 80,30</span>
+        </button>
+      </div>
+    </aside>
+
+  </div>
+
+  <script>
+    (function () {
+      var deliveryFee = 6.00;
+      var subtotalEl = document.getElementById('summary-subtotal');
+      var feeEl = document.getElementById('summary-fee');
+      var totalEl = document.getElementById('summary-total');
+      var submitLabelEl = document.getElementById('submit-btn-label');
+      var addressFields = document.getElementById('address-fields');
+
+      function formatBRL(val) {
+        return 'R$ ' + val.toFixed(2).replace('.', ',');
+      }
+
+      function recalc() {
+        var subtotal = 0;
+        document.querySelectorAll('.cart-item').forEach(function (item) {
+          var unit = parseFloat(item.getAttribute('data-unit-price'));
+          var q = parseInt(item.querySelector('.item-qty').textContent, 10);
+          var sub = unit * q;
+          item.querySelector('.item-subtotal').textContent = formatBRL(sub);
+          subtotal += sub;
+        });
+        var total = subtotal + deliveryFee;
+        subtotalEl.textContent = formatBRL(subtotal);
+        feeEl.textContent = deliveryFee === 0 ? 'Grátis' : formatBRL(deliveryFee);
+        totalEl.textContent = formatBRL(total);
+        submitLabelEl.textContent = 'Enviar pedido • ' + formatBRL(total);
+      }
+
+      document.querySelectorAll('.item-plus').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var qtyEl = btn.closest('.cart-item').querySelector('.item-qty');
+          qtyEl.textContent = parseInt(qtyEl.textContent, 10) + 1;
+          recalc();
+        });
+      });
+
+      document.querySelectorAll('.item-minus').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var qtyEl = btn.closest('.cart-item').querySelector('.item-qty');
+          var val = parseInt(qtyEl.textContent, 10);
+          if (val > 1) {
+            qtyEl.textContent = val - 1;
+            recalc();
+          }
+        });
+      });
+
+      document.querySelectorAll('.remove-item').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          btn.closest('.cart-item').remove();
+          recalc();
+        });
+      });
+
+      document.querySelectorAll('.fulfillment-card').forEach(function (card) {
+        card.addEventListener('click', function () {
+          document.querySelectorAll('.fulfillment-card').forEach(function (c) {
+            c.setAttribute('aria-pressed', 'false');
+            c.classList.remove('bg-dark-surface-container-high', 'border-2', 'border-dark-primary');
+            c.classList.add('bg-dark-surface-container', 'border', 'border-dark-outline');
+            c.querySelector('.check-icon').classList.add('hidden');
+          });
+          card.setAttribute('aria-pressed', 'true');
+          card.classList.remove('bg-dark-surface-container', 'border', 'border-dark-outline');
+          card.classList.add('bg-dark-surface-container-high', 'border-2', 'border-dark-primary');
+          card.querySelector('.check-icon').classList.remove('hidden');
+
+          deliveryFee = parseFloat(card.getAttribute('data-fee'));
+          addressFields.hidden = deliveryFee === 0;
+          recalc();
+        });
+      });
+
+      document.querySelectorAll('.pay-opt').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          document.querySelectorAll('.pay-opt').forEach(function (b) {
+            b.setAttribute('aria-pressed', 'false');
+            b.classList.remove('bg-dark-primary', 'text-dark-on-primary', 'font-headline');
+            b.classList.add('bg-dark-surface-container', 'border', 'border-dark-outline', 'text-dark-on-surface', 'font-label');
+          });
+          btn.setAttribute('aria-pressed', 'true');
+          btn.classList.remove('bg-dark-surface-container', 'border', 'border-dark-outline', 'text-dark-on-surface', 'font-label');
+          btn.classList.add('bg-dark-primary', 'text-dark-on-primary', 'font-headline');
+        });
+      });
+
+      document.getElementById('submit-order-btn').addEventListener('click', function () {
+        document.getElementById('order-sent-banner').hidden = false;
+      });
+    })();
+  </script>
+
+
+</body></html>

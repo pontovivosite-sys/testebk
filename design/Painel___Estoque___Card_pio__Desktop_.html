@@ -1,0 +1,323 @@
+<!DOCTYPE html><html lang="pt-BR"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SaborPro — Estoque &amp; Cardápio</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="59a897be1b31094e===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'brand-yellow': '#FFCC00',
+        'on-brand-yellow': '#14100D',
+        'brand-red': '#E01E26',
+        'on-brand-red': '#FFFFFF',
+        'whatsapp': '#22C55E',
+        'on-whatsapp': '#072B14',
+        'success': '#22C55E',
+        'on-success': '#072B14',
+        'error': '#E01E26',
+        'on-error': '#FFFFFF',
+        'light-primary': '#E01E26',
+        'light-on-primary': '#FFFFFF',
+        'light-surface': '#FFF8F0',
+        'light-on-surface': '#1F1B17',
+        'light-surface-container': '#FFFFFF',
+        'light-on-surface-container': '#1F1B17',
+        'light-surface-container-high': '#F7F3EE',
+        'light-on-surface-variant': '#645D59',
+        'light-outline': '#E5DDD5',
+        'dark-primary': '#FFCC00',
+        'dark-on-primary': '#14100D',
+        'dark-surface': '#14100D',
+        'dark-on-surface': '#FFFFFF',
+        'dark-surface-container': '#241A12',
+        'dark-on-surface-container': '#FFFFFF',
+        'dark-surface-container-high': '#2E2116',
+        'dark-on-surface-variant': '#D8C7B4',
+        'dark-outline': '#4A3A2C',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '14px',
+        'md': '16px',
+        'lg': '20px',
+        'xl': '24px',
+        '2xl': '28px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '32px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Sora"', 'sans-serif'],
+        'headline': ['"Sora"', 'sans-serif'],
+        'title': ['"Manrope"', 'sans-serif'],
+        'price': ['"Sora"', 'sans-serif'],
+        'body': ['"Manrope"', 'sans-serif'],
+        'label': ['"Manrope"', 'sans-serif'],
+        'mono': ['"Space Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '800' }],
+        'display-lg-mobile': ['28px', { lineHeight: '32px', letterSpacing: '-0.3px', fontWeight: '800' }],
+        'headline-lg': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '800' }],
+        'headline-lg-mobile': ['24px', { lineHeight: '28px', letterSpacing: '-0.2px', fontWeight: '800' }],
+        'headline-md': ['20px', { lineHeight: '26px', letterSpacing: '0.2px', fontWeight: '700' }],
+        'title-lg': ['18px', { lineHeight: '24px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '22px', fontWeight: '700' }],
+        'price-lg': ['22px', { lineHeight: '26px', fontWeight: '800' }],
+        'price-md': ['18px', { lineHeight: '22px', fontWeight: '800' }],
+        'body-md': ['14px', { lineHeight: '20px', fontWeight: '500' }],
+        'body-sm': ['13px', { lineHeight: '18px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', fontWeight: '700' }],
+        'label-md': ['12px', { lineHeight: '16px', fontWeight: '700' }],
+        'label-sm': ['11px', { lineHeight: '14px', fontWeight: '600' }],
+        'mono-md': ['13px', { lineHeight: '18px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '250ms',
+        'surface-exit': '180ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&amp;family=Sora:wght@700;800&amp;family=Space+Mono:wght@400;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+    @media (prefers-reduced-motion: reduce) {
+      .animate-pulse { animation: none; }
+    }
+  </style>
+</head>
+<body class="bg-light-surface-container-high text-light-on-surface font-body antialiased">
+  <div class="min-h-screen flex bg-light-surface-container-high">
+
+    <!-- Persistent Left Sidebar (verbatim shell) -->
+    <aside class="w-64 shrink-0 min-h-screen bg-light-surface-container border-r border-light-outline flex flex-col justify-between p-gutter-lg">
+      <div class="flex flex-col gap-gutter-xl">
+        <div class="flex items-center gap-gutter-md px-gutter-sm">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrBbVvqvGSAm3lPEGQNVbEYB2IP0L0pQ6rhwVVneuSGX5js9s4QN3tsASits0pJhZMmokzUnYuhw3Q19V0bZZs29YlfgBofGldzCtzjXCYGz48sJZhUpdmyCvNvyjKV3NJ5g1-LJcKEtz4uG6AWrB9IHk4NAj-quN8QNhVZEkwi-un3ZG8fERpX97sECsrcKHH6S2h26dAAV4nRcKTLqRIeK_IUo0lghS-woAD8yuIgksMKdLY1YKXqU" alt="Braseiro Burger" class="w-11 h-11 rounded-full object-cover border border-light-outline shrink-0" data-stitch-original-src="d6c667d3f635102e===../../images/logo_braseiro.jpg">
+          <div>
+            <span class="font-headline text-title-md text-light-on-surface block" data-design-text-token="title-md">Braseiro Burger</span>
+            <span class="font-label text-label-sm text-light-on-surface-variant block" data-design-text-token="label-sm">Painel SaborPro</span>
+          </div>
+        </div>
+
+        <nav aria-label="Menu principal" class="flex flex-col gap-gutter-xs">
+          <a href="../painel-dashboard/PainelDashboard.html" class="flex items-center gap-gutter-md min-h-[44px] px-gutter-md rounded-md text-light-on-surface-variant hover:bg-light-surface-container-high font-label text-label-lg">
+            <span class="material-symbols-outlined" aria-hidden="true">dashboard</span>
+            <span data-design-text-token="label-lg">Painel</span>
+          </a>
+          <a href="../painel-pedidos/PainelPedidos.html" class="flex items-center justify-between min-h-[44px] px-gutter-md rounded-md text-light-on-surface-variant hover:bg-light-surface-container-high font-label text-label-lg">
+            <span class="flex items-center gap-gutter-md">
+              <span class="material-symbols-outlined" aria-hidden="true">receipt_long</span>
+              <span data-design-text-token="label-lg">Pedidos</span>
+            </span>
+            <span class="px-gutter-sm py-gutter-xs rounded-full bg-light-primary text-light-on-primary font-headline text-label-sm tabular-nums" data-design-text-token="label-sm">2</span>
+          </a>
+          <a href="../painel-mesas/PainelMesas.html" class="flex items-center gap-gutter-md min-h-[44px] px-gutter-md rounded-md text-light-on-surface-variant hover:bg-light-surface-container-high font-label text-label-lg">
+            <span class="material-symbols-outlined" aria-hidden="true">table_restaurant</span>
+            <span data-design-text-token="label-lg">Mesas</span>
+          </a>
+          <a href="../painel-estoque/PainelEstoque.html" aria-current="page" class="flex items-center gap-gutter-md min-h-[44px] px-gutter-md rounded-md bg-light-primary/10 border border-light-primary/30 text-light-on-surface font-headline text-label-lg">
+            <span class="material-symbols-outlined text-light-primary" aria-hidden="true">inventory_2</span>
+            <span data-design-text-token="label-lg">Estoque</span>
+          </a>
+          <a href="../painel-whatsapp/PainelWhatsApp.html" class="flex items-center gap-gutter-md min-h-[44px] px-gutter-md rounded-md text-light-on-surface-variant hover:bg-light-surface-container-high font-label text-label-lg">
+            <span class="material-symbols-outlined" aria-hidden="true">chat</span>
+            <span data-design-text-token="label-lg">WhatsApp</span>
+          </a>
+          <a href="../painel-pagamentos/PainelPagamentos.html" class="flex items-center gap-gutter-md min-h-[44px] px-gutter-md rounded-md text-light-on-surface-variant hover:bg-light-surface-container-high font-label text-label-lg">
+            <span class="material-symbols-outlined" aria-hidden="true">payments</span>
+            <span data-design-text-token="label-lg">Pagamentos</span>
+          </a>
+          <a href="../painel-impressora/PainelImpressora.html" class="flex items-center gap-gutter-md min-h-[44px] px-gutter-md rounded-md text-light-on-surface-variant hover:bg-light-surface-container-high font-label text-label-lg">
+            <span class="material-symbols-outlined" aria-hidden="true">print</span>
+            <span data-design-text-token="label-lg">Impressora</span>
+          </a>
+          <a href="../painel-personalizacao/Personalizacao.html" class="flex items-center gap-gutter-md min-h-[44px] px-gutter-md rounded-md text-light-on-surface-variant hover:bg-light-surface-container-high font-label text-label-lg">
+            <span class="material-symbols-outlined" aria-hidden="true">tune</span>
+            <span data-design-text-token="label-lg">Configurações</span>
+          </a>
+        </nav>
+      </div>
+
+      <div class="pt-gutter-md border-t border-light-outline">
+        <a href="../loja-home/HomeDaLoja.html" class="flex items-center justify-between px-gutter-md py-gutter-sm rounded-md bg-light-surface-container-high text-light-on-surface font-label text-label-md hover:brightness-95">
+          <span data-design-text-token="label-md">Ver loja online</span>
+          <span class="material-symbols-outlined text-body-md" aria-hidden="true">open_in_new</span>
+        </a>
+      </div>
+    </aside>
+
+    <!-- Main Content Area -->
+    <div class="flex-1 flex flex-col min-w-0">
+
+      <!-- Top Header (verbatim shell) -->
+      <header class="bg-light-surface-container border-b border-light-outline px-gutter-xl py-gutter-md flex items-center justify-between gap-gutter-lg">
+        <div class="flex items-center gap-gutter-lg">
+          <h1 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Estoque &amp; Cardápio</h1>
+
+          <div class="inline-flex items-center gap-gutter-sm px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-high border border-light-outline">
+            <span class="w-2.5 h-2.5 rounded-full bg-success animate-pulse inline-block" aria-hidden="true"></span>
+            <span class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Loja aberta</span>
+          </div>
+        </div>
+
+        <div class="flex items-center gap-gutter-md">
+          <form role="search" onsubmit="return false;" class="flex items-center w-72 rounded-full bg-light-surface-container-high border border-light-outline px-gutter-md min-h-[40px]">
+            <span class="material-symbols-outlined text-light-on-surface-variant mr-gutter-sm text-title-md" aria-hidden="true">search</span>
+            <input type="search" aria-label="Buscar produto" placeholder="Buscar produto ou insumo..." class="w-full bg-transparent border-none text-light-on-surface placeholder-light-on-surface-variant font-body text-body-sm focus:ring-0 p-0">
+          </form>
+
+          <div class="flex items-center gap-gutter-sm pl-gutter-sm">
+            <div class="w-10 h-10 rounded-full bg-light-primary text-light-on-primary flex items-center justify-center font-headline text-label-lg" aria-hidden="true">RM</div>
+            <div class="hidden lg:block">
+              <span class="font-label text-label-md text-light-on-surface block" data-design-text-token="label-md">Ricardo Martins</span>
+              <span class="font-body text-label-sm text-light-on-surface-variant block" data-design-text-token="label-sm">Gerente</span>
+            </div>
+          </div>
+        </div>
+      </header>
+
+      <!-- Main Stock Content -->
+      <main class="p-gutter-xl flex flex-col gap-gutter-xl">
+
+        <!-- Top Summary & Alert -->
+        <div class="flex flex-wrap items-center justify-between gap-gutter-md">
+          <div class="flex items-center gap-gutter-md">
+            <div class="px-gutter-lg py-gutter-sm rounded-full bg-light-surface-container border border-light-outline font-label text-label-md text-light-on-surface tabular-nums" data-design-text-token="label-md">
+              24 itens ativos
+            </div>
+            <div class="inline-flex items-center gap-gutter-sm px-gutter-lg py-gutter-sm rounded-full bg-light-primary/10 border border-light-primary/30 font-headline text-label-md text-light-on-surface tabular-nums" data-design-text-token="label-md">
+              <span class="material-symbols-outlined text-light-primary text-title-md" aria-hidden="true">warning</span>
+              2 itens acabando
+            </div>
+          </div>
+
+          <button type="button" class="min-h-[44px] px-gutter-xl rounded-full bg-light-primary text-light-on-primary font-headline text-label-md flex items-center gap-gutter-sm" data-design-text-token="label-md">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">add</span>
+            <span>Novo produto</span>
+          </button>
+        </div>
+
+        <!-- Product & Stock Table -->
+        <section class="rounded-lg bg-light-surface-container border border-light-outline overflow-hidden">
+          <table class="w-full text-left border-collapse">
+            <thead>
+              <tr class="border-b border-light-outline bg-light-surface-container-high">
+                <th class="py-gutter-md px-gutter-lg font-headline text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Produto</th>
+                <th class="py-gutter-md px-gutter-lg font-headline text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Categoria</th>
+                <th class="py-gutter-md px-gutter-lg font-headline text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Preço</th>
+                <th class="py-gutter-md px-gutter-lg font-headline text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Estoque</th>
+                <th class="py-gutter-md px-gutter-lg font-headline text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Status</th>
+                <th class="py-gutter-md px-gutter-lg font-headline text-label-md text-light-on-surface-variant text-right" data-design-text-token="label-md">Ação</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-light-outline">
+              <tr>
+                <td class="py-gutter-md px-gutter-lg">
+                  <div class="flex items-center gap-gutter-md">
+                    <img src="https://lh3.googleusercontent.com/aida/ALJJyrDe9r8-V8Ux1UvZajsice9PHYaOY12bTUuLCUkzbT1UNEPJV9RFpFTs99TjTVGUlH3ZPwu-BNIIjb_p9w_crWXdGDiHtS1M-kNk1tQs_GzHM-h0ZcgEyHF2qH9hsc2Gd42lNgRFYpOIJrauuOLrNCA3-UAuHC1ghAIucmSufXPKWA8yhv5RfyBGXsKZSq9sLzfi0Kw1yPbxoGRWF9rlJU17_sU0ZGCNSvL_8tiesfi8DUltXqaBsGaU6jUwNw" alt="Braseiro Duplo Bacon" class="w-12 h-12 rounded-md object-cover shrink-0" data-stitch-original-src="c71af26e070461a7===../../images/burger_duplo_bacon.jpg">
+                    <span class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">Braseiro Duplo Bacon</span>
+                  </div>
+                </td>
+                <td class="py-gutter-md px-gutter-lg font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Artesanais</td>
+                <td class="py-gutter-md px-gutter-lg font-price text-title-md text-light-on-surface tabular-nums" data-design-text-token="title-md">R$ 36,90</td>
+                <td class="py-gutter-md px-gutter-lg font-body text-body-md text-light-on-surface tabular-nums" data-design-text-token="body-md">42 un</td>
+                <td class="py-gutter-md px-gutter-lg">
+                  <span class="px-gutter-md py-gutter-xs rounded-full bg-success/20 font-label text-label-sm text-light-on-surface" data-design-text-token="label-sm">Ativo</span>
+                </td>
+                <td class="py-gutter-md px-gutter-lg text-right">
+                  <button type="button" class="px-gutter-md py-gutter-xs rounded-full border border-light-outline font-label text-label-md text-light-on-surface hover:bg-light-surface-container-high" data-design-text-token="label-md">Editar</button>
+                </td>
+              </tr>
+
+              <tr>
+                <td class="py-gutter-md px-gutter-lg">
+                  <div class="flex items-center gap-gutter-md">
+                    <img src="https://lh3.googleusercontent.com/aida/ALJJyrDXiMP7DTzhiGEk1Uj53DvYytGtZVS2scsvBS9ecN7Nw3FP3yC6F7SHfnHV0JoHIDAGJqrO-Y2k4cEyclf0AAbN3NsVQmvRb-YcIQzKTtJGSg8oG4sQxhEC-GprYaFoYcINdokhEFPGytOprGOnc9ujpkWD3MRUSmUYphA0mzEA3lnsK0KKWPLGxcwW00IGUWPFV81yhV1QcoJ6G0U5ip9UECk3jXiHT4EW-0252ppXsiC9yhZXSV-NxB9DT_jGwTc" alt="Smash Clássico Americano" class="w-12 h-12 rounded-md object-cover shrink-0" data-stitch-original-src="2eaa9b89d12271d6===../../images/burger_smash_classico.jpg">
+                    <span class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">Smash Clássico Americano</span>
+                  </div>
+                </td>
+                <td class="py-gutter-md px-gutter-lg font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Artesanais</td>
+                <td class="py-gutter-md px-gutter-lg font-price text-title-md text-light-on-surface tabular-nums" data-design-text-token="title-md">R$ 27,90</td>
+                <td class="py-gutter-md px-gutter-lg font-headline text-body-md text-light-primary tabular-nums" data-design-text-token="body-md">4 un (baixo)</td>
+                <td class="py-gutter-md px-gutter-lg">
+                  <span class="px-gutter-md py-gutter-xs rounded-full bg-brand-yellow/25 font-label text-label-sm text-light-on-surface" data-design-text-token="label-sm">Acabando</span>
+                </td>
+                <td class="py-gutter-md px-gutter-lg text-right">
+                  <button type="button" class="px-gutter-md py-gutter-xs rounded-full border border-light-outline font-label text-label-md text-light-on-surface hover:bg-light-surface-container-high" data-design-text-token="label-md">Repor</button>
+                </td>
+              </tr>
+
+              <tr>
+                <td class="py-gutter-md px-gutter-lg">
+                  <div class="flex items-center gap-gutter-md">
+                    <img src="https://lh3.googleusercontent.com/aida/ALJJyrD6fNXV5Hx-vqaQUlV_BP0fWt6Rb5m8smfrEo3tldHvRBSu3UCZW3Hna4Li8hQZ4fz4i1ulTmG4jLdj8U01fxevKrxYBeq9O29yhHKpy8B0Bjn-b0H6w-hC9_hF_9qYsgSDx8b3f8tLPDemUUey2wYeUvJdeHn3InnMu65BP1p_jWbN92r9Sf0dyvhp7CBiIgayjp28qhJGHi_ONtPdMeg3FIm5ewfSabGKz244B5FYSlNsbdpLkfHEHPvtwdI" alt="Costela BBQ Artesanal" class="w-12 h-12 rounded-md object-cover grayscale shrink-0" data-stitch-original-src="40e9da8eaf855227===../../images/burger_costela_bbq.jpg">
+                    <span class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">Costela BBQ Artesanal</span>
+                  </div>
+                </td>
+                <td class="py-gutter-md px-gutter-lg font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Artesanais</td>
+                <td class="py-gutter-md px-gutter-lg font-price text-title-md text-light-on-surface tabular-nums" data-design-text-token="title-md">R$ 39,90</td>
+                <td class="py-gutter-md px-gutter-lg font-body text-body-md text-light-on-surface-variant tabular-nums" data-design-text-token="body-md">0 un</td>
+                <td class="py-gutter-md px-gutter-lg">
+                  <span class="px-gutter-md py-gutter-xs rounded-full bg-light-primary text-light-on-primary font-label text-label-sm" data-design-text-token="label-sm">Pausado</span>
+                </td>
+                <td class="py-gutter-md px-gutter-lg text-right">
+                  <button type="button" class="px-gutter-md py-gutter-xs rounded-full border border-light-outline font-label text-label-md text-light-on-surface hover:bg-light-surface-container-high" data-design-text-token="label-md">Ativar</button>
+                </td>
+              </tr>
+
+              <tr>
+                <td class="py-gutter-md px-gutter-lg">
+                  <div class="flex items-center gap-gutter-md">
+                    <img src="https://lh3.googleusercontent.com/aida/ALJJyrD_76tX4KiJlBpR5ZzE7IqccS_2KpS0zTZadwGQIbvjCa5n1KPcWG8YRUD5Q_19gXl0jdVpENRwzpbqo4W7jkM8plpcW_0y4qM_3u0PKeQjztd9INcTIZtEKhtqlysOE4z-UlSRC8juuB7bC83cA3j6niHvWt2d6XiSTGxvkApjrLYW3AW2NoBT4ujiuNzojkA0nUXbWsYxeOC8wgqJxUiOaCmLQajVmWDJ-vDzMN1Nowh1WbFl4aDTz3j5vtZWTpA" alt="Batata Cheddar e Bacon" class="w-12 h-12 rounded-md object-cover shrink-0" data-stitch-original-src="67b382ebb62a2b08===../../images/porcao_batata_cheddar.jpg">
+                    <span class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">Batata Cheddar &amp; Bacon</span>
+                  </div>
+                </td>
+                <td class="py-gutter-md px-gutter-lg font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Porções</td>
+                <td class="py-gutter-md px-gutter-lg font-price text-title-md text-light-on-surface tabular-nums" data-design-text-token="title-md">R$ 24,90</td>
+                <td class="py-gutter-md px-gutter-lg font-body text-body-md text-light-on-surface tabular-nums" data-design-text-token="body-md">18 un</td>
+                <td class="py-gutter-md px-gutter-lg">
+                  <span class="px-gutter-md py-gutter-xs rounded-full bg-success/20 font-label text-label-sm text-light-on-surface" data-design-text-token="label-sm">Ativo</span>
+                </td>
+                <td class="py-gutter-md px-gutter-lg text-right">
+                  <button type="button" class="px-gutter-md py-gutter-xs rounded-full border border-light-outline font-label text-label-md text-light-on-surface hover:bg-light-surface-container-high" data-design-text-token="label-md">Editar</button>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </section>
+
+      </main>
+    </div>
+
+  </div>
+
+
+</body></html>

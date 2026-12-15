@@ -1,0 +1,270 @@
+<!DOCTYPE html><html lang="pt-BR"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Braseiro Burger — Detalhe do Item</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="59a897be1b31094e===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'brand-yellow': '#FFCC00',
+        'on-brand-yellow': '#14100D',
+        'brand-red': '#E01E26',
+        'on-brand-red': '#FFFFFF',
+        'whatsapp': '#22C55E',
+        'on-whatsapp': '#072B14',
+        'success': '#22C55E',
+        'on-success': '#072B14',
+        'error': '#E01E26',
+        'on-error': '#FFFFFF',
+        'light-primary': '#E01E26',
+        'light-on-primary': '#FFFFFF',
+        'light-surface': '#FFF8F0',
+        'light-on-surface': '#1F1B17',
+        'light-surface-container': '#FFFFFF',
+        'light-on-surface-container': '#1F1B17',
+        'light-surface-container-high': '#F7F3EE',
+        'light-on-surface-variant': '#645D59',
+        'light-outline': '#E5DDD5',
+        'dark-primary': '#FFCC00',
+        'dark-on-primary': '#14100D',
+        'dark-surface': '#14100D',
+        'dark-on-surface': '#FFFFFF',
+        'dark-surface-container': '#241A12',
+        'dark-on-surface-container': '#FFFFFF',
+        'dark-surface-container-high': '#2E2116',
+        'dark-on-surface-variant': '#D8C7B4',
+        'dark-outline': '#4A3A2C',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '14px',
+        'md': '16px',
+        'lg': '20px',
+        'xl': '24px',
+        '2xl': '28px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '32px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Sora"', 'sans-serif'],
+        'headline': ['"Sora"', 'sans-serif'],
+        'title': ['"Manrope"', 'sans-serif'],
+        'price': ['"Sora"', 'sans-serif'],
+        'body': ['"Manrope"', 'sans-serif'],
+        'label': ['"Manrope"', 'sans-serif'],
+        'mono': ['"Space Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '800' }],
+        'display-lg-mobile': ['28px', { lineHeight: '32px', letterSpacing: '-0.3px', fontWeight: '800' }],
+        'headline-lg': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '800' }],
+        'headline-lg-mobile': ['24px', { lineHeight: '28px', letterSpacing: '-0.2px', fontWeight: '800' }],
+        'headline-md': ['20px', { lineHeight: '26px', letterSpacing: '0.2px', fontWeight: '700' }],
+        'title-lg': ['18px', { lineHeight: '24px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '22px', fontWeight: '700' }],
+        'price-lg': ['22px', { lineHeight: '26px', fontWeight: '800' }],
+        'price-md': ['18px', { lineHeight: '22px', fontWeight: '800' }],
+        'body-md': ['14px', { lineHeight: '20px', fontWeight: '500' }],
+        'body-sm': ['13px', { lineHeight: '18px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', fontWeight: '700' }],
+        'label-md': ['12px', { lineHeight: '16px', fontWeight: '700' }],
+        'label-sm': ['11px', { lineHeight: '14px', fontWeight: '600' }],
+        'mono-md': ['13px', { lineHeight: '18px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '250ms',
+        'surface-exit': '180ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&amp;family=Sora:wght@700;800&amp;family=Space+Mono:wght@400;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-dark-surface text-dark-on-surface font-body antialiased">
+  <div class="min-h-screen max-w-md mx-auto bg-dark-surface flex flex-col justify-end">
+
+    <!-- Bottom Sheet Container -->
+    <div class="w-full bg-dark-surface-container rounded-t-2xl border-t border-dark-outline flex flex-col min-h-screen pb-28">
+
+      <!-- Sheet Drag Handle & Hero Photo -->
+      <div class="relative">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrDe9r8-V8Ux1UvZajsice9PHYaOY12bTUuLCUkzbT1UNEPJV9RFpFTs99TjTVGUlH3ZPwu-BNIIjb_p9w_crWXdGDiHtS1M-kNk1tQs_GzHM-h0ZcgEyHF2qH9hsc2Gd42lNgRFYpOIJrauuOLrNCA3-UAuHC1ghAIucmSufXPKWA8yhv5RfyBGXsKZSq9sLzfi0Kw1yPbxoGRWF9rlJU17_sU0ZGCNSvL_8tiesfi8DUltXqaBsGaU6jUwNw" alt="Braseiro Duplo Bacon" class="w-full h-64 object-cover rounded-t-2xl" data-stitch-original-src="c71af26e070461a7===../../images/burger_duplo_bacon.jpg">
+        <div class="absolute top-gutter-md left-1/2 -translate-x-1/2 w-12 h-1.5 rounded-full bg-dark-on-surface/50" aria-hidden="true"></div>
+        <a href="../loja-cardapio/CardapioDaLoja.html" aria-label="Fechar detalhe do item" class="absolute top-gutter-lg right-gutter-lg inline-flex items-center justify-center w-11 h-11 rounded-full bg-dark-surface/90 border border-dark-outline text-dark-on-surface">
+          <span class="material-symbols-outlined" aria-hidden="true">close</span>
+        </a>
+      </div>
+
+      <!-- Item Details -->
+      <main class="px-page-margin pt-gutter-lg flex flex-col gap-gutter-xl flex-1">
+        <section class="flex flex-col gap-gutter-sm">
+          <div class="flex items-start justify-between gap-gutter-md">
+            <h1 class="font-headline text-headline-lg-mobile text-dark-on-surface text-balance" data-design-text-token="headline-lg-mobile">
+              Braseiro Duplo Bacon
+            </h1>
+            <span class="font-price text-price-lg text-dark-primary tabular-nums shrink-0" data-design-text-token="price-lg">R$ 36,90</span>
+          </div>
+          <p class="font-body text-body-md text-dark-on-surface-variant text-pretty" data-design-text-token="body-md">
+            Dois blends 160g grelhados na brasa, queijo cheddar cremoso derretido, bacon em tiras crocantes, cebola caramelizada e maionese defumada da casa no pão brioche selado.
+          </p>
+        </section>
+
+        <!-- Addons Section -->
+        <section class="flex flex-col gap-gutter-md">
+          <div class="flex items-center justify-between">
+            <div>
+              <h2 class="font-headline text-title-lg uppercase tracking-wide text-dark-on-surface" data-design-text-token="title-lg">Turbine com adicionais</h2>
+              <p class="font-body text-body-sm text-dark-on-surface-variant" data-design-text-token="body-sm">Escolha quantos quiser</p>
+            </div>
+            <span class="px-gutter-md py-gutter-xs rounded-full bg-dark-surface-container-high border border-dark-outline font-label text-label-sm text-dark-on-surface-variant" data-design-text-token="label-sm">Opcional</span>
+          </div>
+
+          <div class="flex flex-col gap-gutter-sm">
+            <label class="flex items-center justify-between gap-gutter-md p-gutter-md rounded-lg bg-dark-surface border border-dark-outline cursor-pointer min-h-[52px]">
+              <div class="flex items-center gap-gutter-md">
+                <input type="checkbox" class="addon-check w-5 h-5 rounded-sm bg-dark-surface-container border-dark-outline text-dark-primary focus:ring-brand-yellow" data-price="5.00" checked>
+                <span class="font-body text-body-md text-dark-on-surface" data-design-text-token="body-md">Bacon extra crocante</span>
+              </div>
+              <span class="font-price text-label-lg text-dark-primary tabular-nums" data-design-text-token="label-lg">+ R$ 5,00</span>
+            </label>
+
+            <label class="flex items-center justify-between gap-gutter-md p-gutter-md rounded-lg bg-dark-surface border border-dark-outline cursor-pointer min-h-[52px]">
+              <div class="flex items-center gap-gutter-md">
+                <input type="checkbox" class="addon-check w-5 h-5 rounded-sm bg-dark-surface-container border-dark-outline text-dark-primary focus:ring-brand-yellow" data-price="4.50" checked>
+                <span class="font-body text-body-md text-dark-on-surface" data-design-text-token="body-md">Cheddar cremoso extra</span>
+              </div>
+              <span class="font-price text-label-lg text-dark-primary tabular-nums" data-design-text-token="label-lg">+ R$ 4,50</span>
+            </label>
+
+            <label class="flex items-center justify-between gap-gutter-md p-gutter-md rounded-lg bg-dark-surface border border-dark-outline cursor-pointer min-h-[52px]">
+              <div class="flex items-center gap-gutter-md">
+                <input type="checkbox" class="addon-check w-5 h-5 rounded-sm bg-dark-surface-container border-dark-outline text-dark-primary focus:ring-brand-yellow" data-price="5.00">
+                <span class="font-body text-body-md text-dark-on-surface" data-design-text-token="body-md">Catupiry original</span>
+              </div>
+              <span class="font-price text-label-lg text-dark-primary tabular-nums" data-design-text-token="label-lg">+ R$ 5,00</span>
+            </label>
+
+            <label class="flex items-center justify-between gap-gutter-md p-gutter-md rounded-lg bg-dark-surface border border-dark-outline cursor-pointer min-h-[52px]">
+              <div class="flex items-center gap-gutter-md">
+                <input type="checkbox" class="addon-check w-5 h-5 rounded-sm bg-dark-surface-container border-dark-outline text-dark-primary focus:ring-brand-yellow" data-price="3.00">
+                <span class="font-body text-body-md text-dark-on-surface" data-design-text-token="body-md">Batata palha</span>
+              </div>
+              <span class="font-price text-label-lg text-dark-primary tabular-nums" data-design-text-token="label-lg">+ R$ 3,00</span>
+            </label>
+
+            <label class="flex items-center justify-between gap-gutter-md p-gutter-md rounded-lg bg-dark-surface border border-dark-outline cursor-pointer min-h-[52px]">
+              <div class="flex items-center gap-gutter-md">
+                <input type="checkbox" class="addon-check w-5 h-5 rounded-sm bg-dark-surface-container border-dark-outline text-dark-primary focus:ring-brand-yellow" data-price="2.50">
+                <span class="font-body text-body-md text-dark-on-surface" data-design-text-token="body-md">Milho verde</span>
+              </div>
+              <span class="font-price text-label-lg text-dark-primary tabular-nums" data-design-text-token="label-lg">+ R$ 2,50</span>
+            </label>
+          </div>
+        </section>
+
+        <!-- Observation Field -->
+        <section class="flex flex-col gap-gutter-sm">
+          <label for="item-note" class="font-headline text-title-md text-dark-on-surface" data-design-text-token="title-md">
+            Alguma observação?
+          </label>
+          <textarea id="item-note" rows="2" placeholder="Ex.: Tirar cebola, ponto da carne bem passado..." class="w-full rounded-lg bg-dark-surface border border-dark-outline p-gutter-md text-dark-on-surface placeholder-dark-on-surface-variant font-body text-body-md focus:border-dark-primary focus:ring-brand-yellow"></textarea>
+        </section>
+      </main>
+    </div>
+
+    <!-- Fixed Bottom Quantity + Add Button Bar -->
+    <aside aria-label="Adicionar ao pedido" class="fixed bottom-0 left-0 right-0 z-30 bg-dark-surface-container border-t border-dark-outline">
+      <div class="max-w-md mx-auto px-page-margin py-gutter-md flex items-center justify-between gap-gutter-md">
+        <!-- Quantity Stepper -->
+        <div class="inline-flex items-center gap-gutter-sm rounded-full bg-dark-surface border border-dark-outline p-gutter-xs">
+          <button id="qty-minus" type="button" aria-label="Diminuir quantidade" class="inline-flex items-center justify-center w-11 h-11 rounded-full bg-dark-surface-container-high text-dark-on-surface hover:brightness-110 active:scale-95">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">remove</span>
+          </button>
+          <span id="qty-value" class="font-headline text-title-md text-dark-on-surface px-gutter-sm tabular-nums" data-design-text-token="title-md">1</span>
+          <button id="qty-plus" type="button" aria-label="Aumentar quantidade" class="inline-flex items-center justify-center w-11 h-11 rounded-full bg-dark-surface-container-high text-dark-on-surface hover:brightness-110 active:scale-95">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">add</span>
+          </button>
+        </div>
+
+        <!-- COMPONENT: button-primary -->
+        <a id="add-to-cart-btn" href="../loja-checkout/SeuPedido.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="flex-1 inline-flex items-center justify-center gap-gutter-sm min-h-[48px] px-gutter-lg py-gutter-sm rounded-full bg-dark-primary text-dark-on-primary font-headline text-label-lg tabular-nums transition-transform duration-state-change ease-state-change hover:brightness-95 active:scale-95">
+          <span id="add-btn-label" data-design-text-token="label-lg">Adicionar • R$ 46,40</span>
+        </a>
+      </div>
+    </aside>
+
+  </div>
+
+  <script>
+    (function () {
+      var basePrice = 36.90;
+      var qty = 1;
+      var qtyValueEl = document.getElementById('qty-value');
+      var addLabelEl = document.getElementById('add-btn-label');
+
+      function formatBRL(val) {
+        return 'R$ ' + val.toFixed(2).replace('.', ',');
+      }
+
+      function updateTotal() {
+        var addonsTotal = 0;
+        document.querySelectorAll('.addon-check:checked').forEach(function (cb) {
+          addonsTotal += parseFloat(cb.getAttribute('data-price'));
+        });
+        var total = (basePrice + addonsTotal) * qty;
+        qtyValueEl.textContent = qty;
+        addLabelEl.textContent = 'Adicionar • ' + formatBRL(total);
+      }
+
+      document.querySelectorAll('.addon-check').forEach(function (cb) {
+        cb.addEventListener('change', updateTotal);
+      });
+
+      document.getElementById('qty-minus').addEventListener('click', function () {
+        if (qty > 1) {
+          qty -= 1;
+          updateTotal();
+        }
+      });
+
+      document.getElementById('qty-plus').addEventListener('click', function () {
+        qty += 1;
+        updateTotal();
+      });
+
+      updateTotal();
+    })();
+  </script>
+
+
+</body></html>

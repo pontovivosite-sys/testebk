@@ -1,0 +1,489 @@
+<!DOCTYPE html><html lang="pt-BR"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SaborPro — Mesas</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="59a897be1b31094e===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'brand-yellow': '#FFCC00',
+        'on-brand-yellow': '#14100D',
+        'brand-red': '#E01E26',
+        'on-brand-red': '#FFFFFF',
+        'whatsapp': '#22C55E',
+        'on-whatsapp': '#072B14',
+        'success': '#22C55E',
+        'on-success': '#072B14',
+        'error': '#E01E26',
+        'on-error': '#FFFFFF',
+        'light-primary': '#E01E26',
+        'light-on-primary': '#FFFFFF',
+        'light-surface': '#FFF8F0',
+        'light-on-surface': '#1F1B17',
+        'light-surface-container': '#FFFFFF',
+        'light-on-surface-container': '#1F1B17',
+        'light-surface-container-high': '#F7F3EE',
+        'light-on-surface-variant': '#645D59',
+        'light-outline': '#E5DDD5',
+        'dark-primary': '#FFCC00',
+        'dark-on-primary': '#14100D',
+        'dark-surface': '#14100D',
+        'dark-on-surface': '#FFFFFF',
+        'dark-surface-container': '#241A12',
+        'dark-on-surface-container': '#FFFFFF',
+        'dark-surface-container-high': '#2E2116',
+        'dark-on-surface-variant': '#D8C7B4',
+        'dark-outline': '#4A3A2C',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '14px',
+        'md': '16px',
+        'lg': '20px',
+        'xl': '24px',
+        '2xl': '28px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '32px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Sora"', 'sans-serif'],
+        'headline': ['"Sora"', 'sans-serif'],
+        'title': ['"Manrope"', 'sans-serif'],
+        'price': ['"Sora"', 'sans-serif'],
+        'body': ['"Manrope"', 'sans-serif'],
+        'label': ['"Manrope"', 'sans-serif'],
+        'mono': ['"Space Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '800' }],
+        'display-lg-mobile': ['28px', { lineHeight: '32px', letterSpacing: '-0.3px', fontWeight: '800' }],
+        'headline-lg': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '800' }],
+        'headline-lg-mobile': ['24px', { lineHeight: '28px', letterSpacing: '-0.2px', fontWeight: '800' }],
+        'headline-md': ['20px', { lineHeight: '26px', letterSpacing: '0.2px', fontWeight: '700' }],
+        'title-lg': ['18px', { lineHeight: '24px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '22px', fontWeight: '700' }],
+        'price-lg': ['22px', { lineHeight: '26px', fontWeight: '800' }],
+        'price-md': ['18px', { lineHeight: '22px', fontWeight: '800' }],
+        'body-md': ['14px', { lineHeight: '20px', fontWeight: '500' }],
+        'body-sm': ['13px', { lineHeight: '18px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', fontWeight: '700' }],
+        'label-md': ['12px', { lineHeight: '16px', fontWeight: '700' }],
+        'label-sm': ['11px', { lineHeight: '14px', fontWeight: '600' }],
+        'mono-md': ['13px', { lineHeight: '18px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '250ms',
+        'surface-exit': '180ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&amp;family=Sora:wght@700;800&amp;family=Space+Mono:wght@400;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+    @media (prefers-reduced-motion: reduce) {
+      .animate-pulse { animation: none; }
+    }
+  </style>
+</head>
+<body class="bg-light-surface-container-high text-light-on-surface font-body antialiased">
+  <div class="min-h-screen flex bg-light-surface-container-high">
+
+    <!-- Persistent Left Sidebar (verbatim shell) -->
+    <aside class="w-64 shrink-0 min-h-screen bg-light-surface-container border-r border-light-outline flex flex-col justify-between p-gutter-lg">
+      <div class="flex flex-col gap-gutter-xl">
+        <div class="flex items-center gap-gutter-md px-gutter-sm">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrBbVvqvGSAm3lPEGQNVbEYB2IP0L0pQ6rhwVVneuSGX5js9s4QN3tsASits0pJhZMmokzUnYuhw3Q19V0bZZs29YlfgBofGldzCtzjXCYGz48sJZhUpdmyCvNvyjKV3NJ5g1-LJcKEtz4uG6AWrB9IHk4NAj-quN8QNhVZEkwi-un3ZG8fERpX97sECsrcKHH6S2h26dAAV4nRcKTLqRIeK_IUo0lghS-woAD8yuIgksMKdLY1YKXqU" alt="Braseiro Burger" class="w-11 h-11 rounded-full object-cover border border-light-outline shrink-0" data-stitch-original-src="d6c667d3f635102e===../../images/logo_braseiro.jpg">
+          <div>
+            <span class="font-headline text-title-md text-light-on-surface block" data-design-text-token="title-md">Braseiro Burger</span>
+            <span class="font-label text-label-sm text-light-on-surface-variant block" data-design-text-token="label-sm">Painel SaborPro</span>
+          </div>
+        </div>
+
+        <nav aria-label="Menu principal" class="flex flex-col gap-gutter-xs">
+          <a href="../painel-dashboard/PainelDashboard.html" class="flex items-center gap-gutter-md min-h-[44px] px-gutter-md rounded-md text-light-on-surface-variant hover:bg-light-surface-container-high font-label text-label-lg">
+            <span class="material-symbols-outlined" aria-hidden="true">dashboard</span>
+            <span data-design-text-token="label-lg">Painel</span>
+          </a>
+          <a href="../painel-pedidos/PainelPedidos.html" class="flex items-center justify-between min-h-[44px] px-gutter-md rounded-md text-light-on-surface-variant hover:bg-light-surface-container-high font-label text-label-lg">
+            <span class="flex items-center gap-gutter-md">
+              <span class="material-symbols-outlined" aria-hidden="true">receipt_long</span>
+              <span data-design-text-token="label-lg">Pedidos</span>
+            </span>
+            <span class="px-gutter-sm py-gutter-xs rounded-full bg-light-primary text-light-on-primary font-headline text-label-sm tabular-nums" data-design-text-token="label-sm">2</span>
+          </a>
+          <a href="../painel-mesas/PainelMesas.html" aria-current="page" class="flex items-center gap-gutter-md min-h-[44px] px-gutter-md rounded-md bg-light-primary/10 border border-light-primary/30 text-light-on-surface font-headline text-label-lg">
+            <span class="material-symbols-outlined text-light-primary" aria-hidden="true">table_restaurant</span>
+            <span data-design-text-token="label-lg">Mesas</span>
+          </a>
+          <a href="../painel-estoque/PainelEstoque.html" class="flex items-center gap-gutter-md min-h-[44px] px-gutter-md rounded-md text-light-on-surface-variant hover:bg-light-surface-container-high font-label text-label-lg">
+            <span class="material-symbols-outlined" aria-hidden="true">inventory_2</span>
+            <span data-design-text-token="label-lg">Estoque</span>
+          </a>
+          <a href="../painel-whatsapp/PainelWhatsApp.html" class="flex items-center gap-gutter-md min-h-[44px] px-gutter-md rounded-md text-light-on-surface-variant hover:bg-light-surface-container-high font-label text-label-lg">
+            <span class="material-symbols-outlined" aria-hidden="true">chat</span>
+            <span data-design-text-token="label-lg">WhatsApp</span>
+          </a>
+          <a href="../painel-pagamentos/PainelPagamentos.html" class="flex items-center gap-gutter-md min-h-[44px] px-gutter-md rounded-md text-light-on-surface-variant hover:bg-light-surface-container-high font-label text-label-lg">
+            <span class="material-symbols-outlined" aria-hidden="true">payments</span>
+            <span data-design-text-token="label-lg">Pagamentos</span>
+          </a>
+          <a href="../painel-impressora/PainelImpressora.html" class="flex items-center gap-gutter-md min-h-[44px] px-gutter-md rounded-md text-light-on-surface-variant hover:bg-light-surface-container-high font-label text-label-lg">
+            <span class="material-symbols-outlined" aria-hidden="true">print</span>
+            <span data-design-text-token="label-lg">Impressora</span>
+          </a>
+          <a href="../painel-personalizacao/Personalizacao.html" class="flex items-center gap-gutter-md min-h-[44px] px-gutter-md rounded-md text-light-on-surface-variant hover:bg-light-surface-container-high font-label text-label-lg">
+            <span class="material-symbols-outlined" aria-hidden="true">tune</span>
+            <span data-design-text-token="label-lg">Configurações</span>
+          </a>
+        </nav>
+      </div>
+
+      <div class="pt-gutter-md border-t border-light-outline">
+        <a href="../loja-home/HomeDaLoja.html" class="flex items-center justify-between px-gutter-md py-gutter-sm rounded-md bg-light-surface-container-high text-light-on-surface font-label text-label-md hover:brightness-95">
+          <span data-design-text-token="label-md">Ver loja online</span>
+          <span class="material-symbols-outlined text-body-md" aria-hidden="true">open_in_new</span>
+        </a>
+      </div>
+    </aside>
+
+    <!-- Main Content Area -->
+    <div class="flex-1 flex flex-col min-w-0">
+
+      <!-- Top Header (verbatim shell) -->
+      <header class="bg-light-surface-container border-b border-light-outline px-gutter-xl py-gutter-md flex items-center justify-between gap-gutter-lg">
+        <div class="flex items-center gap-gutter-lg">
+          <h1 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Mesas</h1>
+
+          <div class="inline-flex items-center gap-gutter-sm px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-high border border-light-outline">
+            <span class="w-2.5 h-2.5 rounded-full bg-success animate-pulse inline-block" aria-hidden="true"></span>
+            <span class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Loja aberta</span>
+          </div>
+        </div>
+
+        <div class="flex items-center gap-gutter-md">
+          <form role="search" onsubmit="return false;" class="flex items-center w-72 rounded-full bg-light-surface-container-high border border-light-outline px-gutter-md min-h-[40px]">
+            <span class="material-symbols-outlined text-light-on-surface-variant mr-gutter-sm text-title-md" aria-hidden="true">search</span>
+            <input type="search" aria-label="Buscar mesa" placeholder="Buscar mesa ou garçom..." class="w-full bg-transparent border-none text-light-on-surface placeholder-light-on-surface-variant font-body text-body-sm focus:ring-0 p-0">
+          </form>
+
+          <div class="flex items-center gap-gutter-sm pl-gutter-sm">
+            <div class="w-10 h-10 rounded-full bg-light-primary text-light-on-primary flex items-center justify-center font-headline text-label-lg" aria-hidden="true">RM</div>
+            <div class="hidden lg:block">
+              <span class="font-label text-label-md text-light-on-surface block" data-design-text-token="label-md">Ricardo Martins</span>
+              <span class="font-body text-label-sm text-light-on-surface-variant block" data-design-text-token="label-sm">Gerente</span>
+            </div>
+          </div>
+        </div>
+      </header>
+
+      <!-- Main Body -->
+      <main class="p-gutter-xl pb-24 flex flex-col gap-gutter-lg">
+
+        <!-- Status Legend & Summary -->
+        <div class="flex flex-wrap items-center justify-between gap-gutter-md">
+          <div class="flex items-center gap-gutter-md">
+            <div class="inline-flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded-full bg-success/15 border border-success/40">
+              <span class="w-2.5 h-2.5 rounded-full bg-success inline-block" aria-hidden="true"></span>
+              <span class="font-headline text-label-md text-light-on-surface tabular-nums" data-design-text-token="label-md">7 Livres</span>
+            </div>
+            <div class="inline-flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded-full bg-light-primary/10 border border-light-primary/40">
+              <span class="w-2.5 h-2.5 rounded-full bg-light-primary inline-block" aria-hidden="true"></span>
+              <span class="font-headline text-label-md text-light-on-surface tabular-nums" data-design-text-token="label-md">5 Ocupadas</span>
+            </div>
+          </div>
+
+          <div class="px-gutter-lg py-gutter-sm rounded-full bg-light-surface-container border border-light-outline">
+            <span class="font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Total em aberto: </span>
+            <span class="font-price text-title-md text-light-on-surface tabular-nums" data-design-text-token="title-md">R$ 482,60</span>
+          </div>
+        </div>
+
+        <!-- Split: 1-12 Table Grid + Table Detail Panel -->
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+
+          <!-- 1-12 Tables Grid (8 cols) -->
+          <section aria-label="Mapa de mesas 1 a 12" class="lg:col-span-8 grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-gutter-md items-stretch">
+
+            <!-- Mesa 01 (Livre) -->
+            <button type="button" data-table="01" data-status="livre" class="table-card h-32 rounded-lg bg-success/15 border-2 border-success/40 p-gutter-md flex flex-col justify-between text-left transition-transform duration-state-change hover:scale-[1.02]">
+              <div class="flex items-center justify-between w-full">
+                <span class="font-headline text-title-lg text-light-on-surface tabular-nums" data-design-text-token="title-lg">Mesa 01</span>
+                <span class="w-3 h-3 rounded-full bg-success inline-block" aria-hidden="true"></span>
+              </div>
+              <div>
+                <span class="font-label text-label-md text-light-on-surface block" data-design-text-token="label-md">Livre</span>
+                <span class="font-body text-label-sm text-light-on-surface-variant block" data-design-text-token="label-sm">4 lugares</span>
+              </div>
+            </button>
+
+            <!-- Mesa 02 (Ocupada) -->
+            <button type="button" data-table="02" data-status="ocupada" data-time="22 min" data-total="R$ 86,40" class="table-card h-32 rounded-lg bg-light-primary/10 border-2 border-light-primary/40 p-gutter-md flex flex-col justify-between text-left transition-transform duration-state-change hover:scale-[1.02]">
+              <div class="flex items-center justify-between w-full">
+                <span class="font-headline text-title-lg text-light-on-surface tabular-nums" data-design-text-token="title-lg">Mesa 02</span>
+                <span class="w-3 h-3 rounded-full bg-light-primary inline-block" aria-hidden="true"></span>
+              </div>
+              <div>
+                <span class="font-price text-price-md text-light-on-surface tabular-nums block" data-design-text-token="price-md">R$ 86,40</span>
+                <span class="font-body text-label-sm text-light-on-surface-variant tabular-nums block" data-design-text-token="label-sm">Ocupada • 22 min</span>
+              </div>
+            </button>
+
+            <!-- Mesa 03 (Livre) -->
+            <button type="button" data-table="03" data-status="livre" class="table-card h-32 rounded-lg bg-success/15 border-2 border-success/40 p-gutter-md flex flex-col justify-between text-left transition-transform duration-state-change hover:scale-[1.02]">
+              <div class="flex items-center justify-between w-full">
+                <span class="font-headline text-title-lg text-light-on-surface tabular-nums" data-design-text-token="title-lg">Mesa 03</span>
+                <span class="w-3 h-3 rounded-full bg-success inline-block" aria-hidden="true"></span>
+              </div>
+              <div>
+                <span class="font-label text-label-md text-light-on-surface block" data-design-text-token="label-md">Livre</span>
+                <span class="font-body text-label-sm text-light-on-surface-variant block" data-design-text-token="label-sm">2 lugares</span>
+              </div>
+            </button>
+
+            <!-- Mesa 04 (Ocupada - SELECTED) -->
+            <button type="button" data-table="04" data-status="ocupada" data-time="38 min" data-total="R$ 114,70" class="table-card h-32 rounded-lg bg-light-primary/15 border-2 border-light-primary p-gutter-md flex flex-col justify-between text-left shadow-sm transition-transform duration-state-change hover:scale-[1.02]">
+              <div class="flex items-center justify-between w-full">
+                <span class="font-headline text-title-lg text-light-on-surface tabular-nums" data-design-text-token="title-lg">Mesa 04</span>
+                <span class="w-3 h-3 rounded-full bg-light-primary animate-pulse inline-block" aria-hidden="true"></span>
+              </div>
+              <div>
+                <span class="font-price text-price-md text-light-on-surface tabular-nums block" data-design-text-token="price-md">R$ 114,70</span>
+                <span class="font-body text-label-sm text-light-on-surface-variant tabular-nums block" data-design-text-token="label-sm">Ocupada • 38 min</span>
+              </div>
+            </button>
+
+            <!-- Mesa 05 (Livre) -->
+            <button type="button" data-table="05" data-status="livre" class="table-card h-32 rounded-lg bg-success/15 border-2 border-success/40 p-gutter-md flex flex-col justify-between text-left transition-transform duration-state-change hover:scale-[1.02]">
+              <div class="flex items-center justify-between w-full">
+                <span class="font-headline text-title-lg text-light-on-surface tabular-nums" data-design-text-token="title-lg">Mesa 05</span>
+                <span class="w-3 h-3 rounded-full bg-success inline-block" aria-hidden="true"></span>
+              </div>
+              <div>
+                <span class="font-label text-label-md text-light-on-surface block" data-design-text-token="label-md">Livre</span>
+                <span class="font-body text-label-sm text-light-on-surface-variant block" data-design-text-token="label-sm">4 lugares</span>
+              </div>
+            </button>
+
+            <!-- Mesa 06 (Ocupada) -->
+            <button type="button" data-table="06" data-status="ocupada" data-time="14 min" data-total="R$ 62,00" class="table-card h-32 rounded-lg bg-light-primary/10 border-2 border-light-primary/40 p-gutter-md flex flex-col justify-between text-left transition-transform duration-state-change hover:scale-[1.02]">
+              <div class="flex items-center justify-between w-full">
+                <span class="font-headline text-title-lg text-light-on-surface tabular-nums" data-design-text-token="title-lg">Mesa 06</span>
+                <span class="w-3 h-3 rounded-full bg-light-primary inline-block" aria-hidden="true"></span>
+              </div>
+              <div>
+                <span class="font-price text-price-md text-light-on-surface tabular-nums block" data-design-text-token="price-md">R$ 62,00</span>
+                <span class="font-body text-label-sm text-light-on-surface-variant tabular-nums block" data-design-text-token="label-sm">Ocupada • 14 min</span>
+              </div>
+            </button>
+
+            <!-- Mesa 07 (Livre) -->
+            <button type="button" data-table="07" data-status="livre" class="table-card h-32 rounded-lg bg-success/15 border-2 border-success/40 p-gutter-md flex flex-col justify-between text-left transition-transform duration-state-change hover:scale-[1.02]">
+              <div class="flex items-center justify-between w-full">
+                <span class="font-headline text-title-lg text-light-on-surface tabular-nums" data-design-text-token="title-lg">Mesa 07</span>
+                <span class="w-3 h-3 rounded-full bg-success inline-block" aria-hidden="true"></span>
+              </div>
+              <div>
+                <span class="font-label text-label-md text-light-on-surface block" data-design-text-token="label-md">Livre</span>
+                <span class="font-body text-label-sm text-light-on-surface-variant block" data-design-text-token="label-sm">6 lugares</span>
+              </div>
+            </button>
+
+            <!-- Mesa 08 (Livre) -->
+            <button type="button" data-table="08" data-status="livre" class="table-card h-32 rounded-lg bg-success/15 border-2 border-success/40 p-gutter-md flex flex-col justify-between text-left transition-transform duration-state-change hover:scale-[1.02]">
+              <div class="flex items-center justify-between w-full">
+                <span class="font-headline text-title-lg text-light-on-surface tabular-nums" data-design-text-token="title-lg">Mesa 08</span>
+                <span class="w-3 h-3 rounded-full bg-success inline-block" aria-hidden="true"></span>
+              </div>
+              <div>
+                <span class="font-label text-label-md text-light-on-surface block" data-design-text-token="label-md">Livre</span>
+                <span class="font-body text-label-sm text-light-on-surface-variant block" data-design-text-token="label-sm">4 lugares</span>
+              </div>
+            </button>
+
+            <!-- Mesa 09 (Ocupada) -->
+            <button type="button" data-table="09" data-status="ocupada" data-time="51 min" data-total="R$ 145,50" class="table-card h-32 rounded-lg bg-light-primary/10 border-2 border-light-primary/40 p-gutter-md flex flex-col justify-between text-left transition-transform duration-state-change hover:scale-[1.02]">
+              <div class="flex items-center justify-between w-full">
+                <span class="font-headline text-title-lg text-light-on-surface tabular-nums" data-design-text-token="title-lg">Mesa 09</span>
+                <span class="w-3 h-3 rounded-full bg-light-primary inline-block" aria-hidden="true"></span>
+              </div>
+              <div>
+                <span class="font-price text-price-md text-light-on-surface tabular-nums block" data-design-text-token="price-md">R$ 145,50</span>
+                <span class="font-body text-label-sm text-light-on-surface-variant tabular-nums block" data-design-text-token="label-sm">Ocupada • 51 min</span>
+              </div>
+            </button>
+
+            <!-- Mesa 10 (Livre) -->
+            <button type="button" data-table="10" data-status="livre" class="table-card h-32 rounded-lg bg-success/15 border-2 border-success/40 p-gutter-md flex flex-col justify-between text-left transition-transform duration-state-change hover:scale-[1.02]">
+              <div class="flex items-center justify-between w-full">
+                <span class="font-headline text-title-lg text-light-on-surface tabular-nums" data-design-text-token="title-lg">Mesa 10</span>
+                <span class="w-3 h-3 rounded-full bg-success inline-block" aria-hidden="true"></span>
+              </div>
+              <div>
+                <span class="font-label text-label-md text-light-on-surface block" data-design-text-token="label-md">Livre</span>
+                <span class="font-body text-label-sm text-light-on-surface-variant block" data-design-text-token="label-sm">4 lugares</span>
+              </div>
+            </button>
+
+            <!-- Mesa 11 (Ocupada) -->
+            <button type="button" data-table="11" data-status="ocupada" data-time="19 min" data-total="R$ 74,00" class="table-card h-32 rounded-lg bg-light-primary/10 border-2 border-light-primary/40 p-gutter-md flex flex-col justify-between text-left transition-transform duration-state-change hover:scale-[1.02]">
+              <div class="flex items-center justify-between w-full">
+                <span class="font-headline text-title-lg text-light-on-surface tabular-nums" data-design-text-token="title-lg">Mesa 11</span>
+                <span class="w-3 h-3 rounded-full bg-light-primary inline-block" aria-hidden="true"></span>
+              </div>
+              <div>
+                <span class="font-price text-price-md text-light-on-surface tabular-nums block" data-design-text-token="price-md">R$ 74,00</span>
+                <span class="font-body text-label-sm text-light-on-surface-variant tabular-nums block" data-design-text-token="label-sm">Ocupada • 19 min</span>
+              </div>
+            </button>
+
+            <!-- Mesa 12 (Livre) -->
+            <button type="button" data-table="12" data-status="livre" class="table-card h-32 rounded-lg bg-success/15 border-2 border-success/40 p-gutter-md flex flex-col justify-between text-left transition-transform duration-state-change hover:scale-[1.02]">
+              <div class="flex items-center justify-between w-full">
+                <span class="font-headline text-title-lg text-light-on-surface tabular-nums" data-design-text-token="title-lg">Mesa 12</span>
+                <span class="w-3 h-3 rounded-full bg-success inline-block" aria-hidden="true"></span>
+              </div>
+              <div>
+                <span class="font-label text-label-md text-light-on-surface block" data-design-text-token="label-md">Livre</span>
+                <span class="font-body text-label-sm text-light-on-surface-variant block" data-design-text-token="label-sm">8 lugares</span>
+              </div>
+            </button>
+
+          </section>
+
+          <!-- Selected Table Detail Panel (4 cols) -->
+          <aside aria-label="Detalhe da mesa selecionada" class="lg:col-span-4 rounded-lg bg-light-surface-container border border-light-outline p-gutter-lg flex flex-col gap-gutter-lg">
+            <div class="flex items-start justify-between gap-gutter-md border-b border-light-outline pb-gutter-md">
+              <div>
+                <h2 id="detail-table-title" class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Mesa 04</h2>
+                <p id="detail-table-meta" class="font-body text-body-sm text-light-on-surface-variant tabular-nums" data-design-text-token="body-sm">Ocupada há 38 min • 4 pessoas</p>
+              </div>
+              <span class="px-gutter-md py-gutter-xs rounded-full bg-light-primary text-light-on-primary font-headline text-label-sm" data-design-text-token="label-sm">Aberta</span>
+            </div>
+
+            <!-- Items Consumed -->
+            <div class="flex flex-col gap-gutter-sm">
+              <div class="flex items-center justify-between">
+                <span class="font-headline text-label-lg text-light-on-surface" data-design-text-token="label-lg">Itens lançados</span>
+                <button type="button" class="font-label text-label-md text-light-primary hover:underline" data-design-text-token="label-md">+ Adicionar item</button>
+              </div>
+
+              <div class="flex flex-col gap-gutter-sm pt-gutter-xs">
+                <div class="flex items-center justify-between py-gutter-xs border-b border-light-outline">
+                  <div>
+                    <p class="font-body text-body-md text-light-on-surface" data-design-text-token="body-md">2x Braseiro Duplo Bacon</p>
+                    <p class="font-body text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Sem cebola</p>
+                  </div>
+                  <span class="font-price text-label-lg text-light-on-surface tabular-nums" data-design-text-token="label-lg">R$ 73,80</span>
+                </div>
+
+                <div class="flex items-center justify-between py-gutter-xs border-b border-light-outline">
+                  <div>
+                    <p class="font-body text-body-md text-light-on-surface" data-design-text-token="body-md">1x Batata Cheddar &amp; Bacon</p>
+                  </div>
+                  <span class="font-price text-label-lg text-light-on-surface tabular-nums" data-design-text-token="label-lg">R$ 24,90</span>
+                </div>
+
+                <div class="flex items-center justify-between py-gutter-xs">
+                  <div>
+                    <p class="font-body text-body-md text-light-on-surface" data-design-text-token="body-md">2x Refrigerante Lata 350ml</p>
+                  </div>
+                  <span class="font-price text-label-lg text-light-on-surface tabular-nums" data-design-text-token="label-lg">R$ 16,00</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Totals -->
+            <div class="rounded-md bg-light-surface-container-high p-gutter-md flex flex-col gap-gutter-xs">
+              <div class="flex items-center justify-between">
+                <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Subtotal</span>
+                <span class="font-body text-body-sm text-light-on-surface tabular-nums" data-design-text-token="body-sm">R$ 114,70</span>
+              </div>
+              <div class="flex items-center justify-between">
+                <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Taxa de serviço (10%)</span>
+                <span class="font-body text-body-sm text-light-on-surface tabular-nums" data-design-text-token="body-sm">R$ 11,47</span>
+              </div>
+              <div class="flex items-center justify-between pt-gutter-xs border-t border-light-outline mt-gutter-xs">
+                <span class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">Total da mesa</span>
+                <span id="detail-table-total" class="font-price text-price-lg text-light-primary tabular-nums" data-design-text-token="price-lg">R$ 126,17</span>
+              </div>
+            </div>
+
+            <!-- Actions -->
+            <div class="flex items-center gap-gutter-sm">
+              <button type="button" aria-label="Imprimir conferência da mesa" class="inline-flex items-center justify-center w-12 h-12 rounded-full border border-light-outline bg-light-surface-container-high text-light-on-surface">
+                <span class="material-symbols-outlined" aria-hidden="true">print</span>
+              </button>
+              <button id="close-bill-btn" type="button" class="flex-1 min-h-[48px] px-gutter-lg rounded-full bg-light-primary text-light-on-primary font-headline text-label-lg tabular-nums transition-transform duration-state-change active:scale-95" data-design-text-token="label-lg">
+                Fechar conta • R$ 126,17
+              </button>
+            </div>
+          </aside>
+
+        </div>
+      </main>
+    </div>
+
+    <!-- Bill Closed Toast -->
+    <div id="mesa-toast" role="status" hidden class="fixed bottom-6 right-6 z-40 px-gutter-lg py-gutter-md rounded-full bg-light-on-surface text-light-surface-container font-label text-label-md shadow-lg flex items-center gap-gutter-sm">
+      <span class="material-symbols-outlined text-success" aria-hidden="true">check_circle</span>
+      <span data-design-text-token="label-md">Conta da Mesa 04 fechada e mesa liberada!</span>
+    </div>
+
+  </div>
+
+  <script>
+    (function () {
+      var titleEl = document.getElementById('detail-table-title');
+      var metaEl = document.getElementById('detail-table-meta');
+      var toast = document.getElementById('mesa-toast');
+
+      document.querySelectorAll('.table-card').forEach(function (card) {
+        card.addEventListener('click', function () {
+          var num = card.getAttribute('data-table');
+          var status = card.getAttribute('data-status');
+          titleEl.textContent = 'Mesa ' + num;
+          if (status === 'ocupada') {
+            metaEl.textContent = 'Ocupada há ' + card.getAttribute('data-time') + ' • Parcial ' + card.getAttribute('data-total');
+          } else {
+            metaEl.textContent = 'Mesa livre • Pronta para abrir comanda';
+          }
+        });
+      });
+
+      document.getElementById('close-bill-btn').addEventListener('click', function () {
+        toast.hidden = false;
+        setTimeout(function () { toast.hidden = true; }, 2500);
+      });
+    })();
+  </script>
+
+
+</body></html>

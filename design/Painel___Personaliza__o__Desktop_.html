@@ -1,0 +1,328 @@
+<!DOCTYPE html><html lang="pt-BR"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SaborPro — Personalização da Loja</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="59a897be1b31094e===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'brand-yellow': '#FFCC00',
+        'on-brand-yellow': '#14100D',
+        'brand-red': '#E01E26',
+        'on-brand-red': '#FFFFFF',
+        'whatsapp': '#22C55E',
+        'on-whatsapp': '#072B14',
+        'success': '#22C55E',
+        'on-success': '#072B14',
+        'error': '#E01E26',
+        'on-error': '#FFFFFF',
+        'light-primary': '#E01E26',
+        'light-on-primary': '#FFFFFF',
+        'light-surface': '#FFF8F0',
+        'light-on-surface': '#1F1B17',
+        'light-surface-container': '#FFFFFF',
+        'light-on-surface-container': '#1F1B17',
+        'light-surface-container-high': '#F7F3EE',
+        'light-on-surface-variant': '#645D59',
+        'light-outline': '#E5DDD5',
+        'dark-primary': '#FFCC00',
+        'dark-on-primary': '#14100D',
+        'dark-surface': '#14100D',
+        'dark-on-surface': '#FFFFFF',
+        'dark-surface-container': '#241A12',
+        'dark-on-surface-container': '#FFFFFF',
+        'dark-surface-container-high': '#2E2116',
+        'dark-on-surface-variant': '#D8C7B4',
+        'dark-outline': '#4A3A2C',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '14px',
+        'md': '16px',
+        'lg': '20px',
+        'xl': '24px',
+        '2xl': '28px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '32px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Sora"', 'sans-serif'],
+        'headline': ['"Sora"', 'sans-serif'],
+        'title': ['"Manrope"', 'sans-serif'],
+        'price': ['"Sora"', 'sans-serif'],
+        'body': ['"Manrope"', 'sans-serif'],
+        'label': ['"Manrope"', 'sans-serif'],
+        'mono': ['"Space Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '800' }],
+        'display-lg-mobile': ['28px', { lineHeight: '32px', letterSpacing: '-0.3px', fontWeight: '800' }],
+        'headline-lg': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '800' }],
+        'headline-lg-mobile': ['24px', { lineHeight: '28px', letterSpacing: '-0.2px', fontWeight: '800' }],
+        'headline-md': ['20px', { lineHeight: '26px', letterSpacing: '0.2px', fontWeight: '700' }],
+        'title-lg': ['18px', { lineHeight: '24px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '22px', fontWeight: '700' }],
+        'price-lg': ['22px', { lineHeight: '26px', fontWeight: '800' }],
+        'price-md': ['18px', { lineHeight: '22px', fontWeight: '800' }],
+        'body-md': ['14px', { lineHeight: '20px', fontWeight: '500' }],
+        'body-sm': ['13px', { lineHeight: '18px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', fontWeight: '700' }],
+        'label-md': ['12px', { lineHeight: '16px', fontWeight: '700' }],
+        'label-sm': ['11px', { lineHeight: '14px', fontWeight: '600' }],
+        'mono-md': ['13px', { lineHeight: '18px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '250ms',
+        'surface-exit': '180ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&amp;family=Sora:wght@700;800&amp;family=Space+Mono:wght@400;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+    @media (prefers-reduced-motion: reduce) {
+      .animate-pulse { animation: none; }
+    }
+  </style>
+</head>
+<body class="bg-light-surface-container-high text-light-on-surface font-body antialiased">
+  <div class="min-h-screen flex bg-light-surface-container-high">
+
+    <!-- Persistent Left Sidebar (verbatim shell) -->
+    <aside class="w-64 shrink-0 min-h-screen bg-light-surface-container border-r border-light-outline flex flex-col justify-between p-gutter-lg">
+      <div class="flex flex-col gap-gutter-xl">
+        <div class="flex items-center gap-gutter-md px-gutter-sm">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrBbVvqvGSAm3lPEGQNVbEYB2IP0L0pQ6rhwVVneuSGX5js9s4QN3tsASits0pJhZMmokzUnYuhw3Q19V0bZZs29YlfgBofGldzCtzjXCYGz48sJZhUpdmyCvNvyjKV3NJ5g1-LJcKEtz4uG6AWrB9IHk4NAj-quN8QNhVZEkwi-un3ZG8fERpX97sECsrcKHH6S2h26dAAV4nRcKTLqRIeK_IUo0lghS-woAD8yuIgksMKdLY1YKXqU" alt="Braseiro Burger" class="w-11 h-11 rounded-full object-cover border border-light-outline shrink-0" data-stitch-original-src="d6c667d3f635102e===../../images/logo_braseiro.jpg">
+          <div>
+            <span class="font-headline text-title-md text-light-on-surface block" data-design-text-token="title-md">Braseiro Burger</span>
+            <span class="font-label text-label-sm text-light-on-surface-variant block" data-design-text-token="label-sm">Painel SaborPro</span>
+          </div>
+        </div>
+
+        <nav aria-label="Menu principal" class="flex flex-col gap-gutter-xs">
+          <a href="../painel-dashboard/PainelDashboard.html" class="flex items-center gap-gutter-md min-h-[44px] px-gutter-md rounded-md text-light-on-surface-variant hover:bg-light-surface-container-high font-label text-label-lg">
+            <span class="material-symbols-outlined" aria-hidden="true">dashboard</span>
+            <span data-design-text-token="label-lg">Painel</span>
+          </a>
+          <a href="../painel-pedidos/PainelPedidos.html" class="flex items-center justify-between min-h-[44px] px-gutter-md rounded-md text-light-on-surface-variant hover:bg-light-surface-container-high font-label text-label-lg">
+            <span class="flex items-center gap-gutter-md">
+              <span class="material-symbols-outlined" aria-hidden="true">receipt_long</span>
+              <span data-design-text-token="label-lg">Pedidos</span>
+            </span>
+            <span class="px-gutter-sm py-gutter-xs rounded-full bg-light-primary text-light-on-primary font-headline text-label-sm tabular-nums" data-design-text-token="label-sm">2</span>
+          </a>
+          <a href="../painel-mesas/PainelMesas.html" class="flex items-center gap-gutter-md min-h-[44px] px-gutter-md rounded-md text-light-on-surface-variant hover:bg-light-surface-container-high font-label text-label-lg">
+            <span class="material-symbols-outlined" aria-hidden="true">table_restaurant</span>
+            <span data-design-text-token="label-lg">Mesas</span>
+          </a>
+          <a href="../painel-estoque/PainelEstoque.html" class="flex items-center gap-gutter-md min-h-[44px] px-gutter-md rounded-md text-light-on-surface-variant hover:bg-light-surface-container-high font-label text-label-lg">
+            <span class="material-symbols-outlined" aria-hidden="true">inventory_2</span>
+            <span data-design-text-token="label-lg">Estoque</span>
+          </a>
+          <a href="../painel-whatsapp/PainelWhatsApp.html" class="flex items-center gap-gutter-md min-h-[44px] px-gutter-md rounded-md text-light-on-surface-variant hover:bg-light-surface-container-high font-label text-label-lg">
+            <span class="material-symbols-outlined" aria-hidden="true">chat</span>
+            <span data-design-text-token="label-lg">WhatsApp</span>
+          </a>
+          <a href="../painel-pagamentos/PainelPagamentos.html" class="flex items-center gap-gutter-md min-h-[44px] px-gutter-md rounded-md text-light-on-surface-variant hover:bg-light-surface-container-high font-label text-label-lg">
+            <span class="material-symbols-outlined" aria-hidden="true">payments</span>
+            <span data-design-text-token="label-lg">Pagamentos</span>
+          </a>
+          <a href="../painel-impressora/PainelImpressora.html" class="flex items-center gap-gutter-md min-h-[44px] px-gutter-md rounded-md text-light-on-surface-variant hover:bg-light-surface-container-high font-label text-label-lg">
+            <span class="material-symbols-outlined" aria-hidden="true">print</span>
+            <span data-design-text-token="label-lg">Impressora</span>
+          </a>
+          <a href="../painel-personalizacao/Personalizacao.html" aria-current="page" class="flex items-center gap-gutter-md min-h-[44px] px-gutter-md rounded-md bg-light-primary/10 border border-light-primary/30 text-light-on-surface font-headline text-label-lg">
+            <span class="material-symbols-outlined text-light-primary" aria-hidden="true">tune</span>
+            <span data-design-text-token="label-lg">Configurações</span>
+          </a>
+        </nav>
+      </div>
+
+      <div class="pt-gutter-md border-t border-light-outline">
+        <a href="../loja-home/HomeDaLoja.html" class="flex items-center justify-between px-gutter-md py-gutter-sm rounded-md bg-light-surface-container-high text-light-on-surface font-label text-label-md hover:brightness-95">
+          <span data-design-text-token="label-md">Ver loja online</span>
+          <span class="material-symbols-outlined text-body-md" aria-hidden="true">open_in_new</span>
+        </a>
+      </div>
+    </aside>
+
+    <!-- Main Content Area -->
+    <div class="flex-1 flex flex-col min-w-0">
+
+      <!-- Top Header (verbatim shell) -->
+      <header class="bg-light-surface-container border-b border-light-outline px-gutter-xl py-gutter-md flex items-center justify-between gap-gutter-lg">
+        <div class="flex items-center gap-gutter-lg">
+          <h1 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Personalização da Loja</h1>
+
+          <div class="inline-flex items-center gap-gutter-sm px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-high border border-light-outline">
+            <span class="w-2.5 h-2.5 rounded-full bg-success animate-pulse inline-block" aria-hidden="true"></span>
+            <span class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Loja aberta</span>
+          </div>
+        </div>
+
+        <div class="flex items-center gap-gutter-md">
+          <div class="flex items-center gap-gutter-sm pl-gutter-sm">
+            <div class="w-10 h-10 rounded-full bg-light-primary text-light-on-primary flex items-center justify-center font-headline text-label-lg" aria-hidden="true">RM</div>
+            <div class="hidden lg:block">
+              <span class="font-label text-label-md text-light-on-surface block" data-design-text-token="label-md">Ricardo Martins</span>
+              <span class="font-body text-label-sm text-light-on-surface-variant block" data-design-text-token="label-sm">Gerente</span>
+            </div>
+          </div>
+        </div>
+      </header>
+
+      <!-- Main Split: White-Label Config + Live Phone Preview -->
+      <main class="p-gutter-xl grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+
+        <!-- Left Form (6 cols) -->
+        <section class="lg:col-span-6 rounded-lg bg-light-surface-container border border-light-outline p-gutter-xl flex flex-col gap-gutter-lg">
+          <div>
+            <h2 class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">Identidade visual da sua loja</h2>
+            <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Troque logo, tema e cores em segundos. A prévia ao lado atualiza na hora.</p>
+          </div>
+
+          <div class="flex flex-col gap-gutter-md">
+            <div class="flex flex-col gap-gutter-xs">
+              <label for="store-name-input" class="font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Nome da loja</label>
+              <input id="store-name-input" type="text" value="Braseiro Burger" class="w-full min-h-[48px] rounded-md bg-light-surface-container-high border border-light-outline px-gutter-md font-body text-body-md text-light-on-surface">
+            </div>
+
+            <div class="flex flex-col gap-gutter-xs">
+              <label for="store-hours-input" class="font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Horário de funcionamento</label>
+              <input id="store-hours-input" type="text" value="Seg a Dom • 18:00 às 23:30" class="w-full min-h-[48px] rounded-md bg-light-surface-container-high border border-light-outline px-gutter-md font-body text-body-md text-light-on-surface">
+            </div>
+
+            <div class="flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Tema do cardápio</span>
+              <div class="grid grid-cols-2 gap-gutter-md">
+                <button id="theme-dark-btn" type="button" aria-pressed="true" class="min-h-[48px] px-gutter-md rounded-lg bg-dark-surface text-dark-on-surface border-2 border-light-primary font-headline text-label-md flex items-center justify-center gap-gutter-sm">
+                  <span class="w-4 h-4 rounded-full bg-brand-yellow inline-block"></span>
+                  <span data-design-text-token="label-md">Escuro (Amarelo)</span>
+                </button>
+                <button id="theme-light-btn" type="button" aria-pressed="false" class="min-h-[48px] px-gutter-md rounded-lg bg-light-surface text-light-on-surface border border-light-outline font-label text-label-md flex items-center justify-center gap-gutter-sm">
+                  <span class="w-4 h-4 rounded-full bg-brand-red inline-block"></span>
+                  <span data-design-text-token="label-md">Claro (Vermelho)</span>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="pt-gutter-md border-t border-light-outline flex items-center justify-between gap-gutter-md">
+            <a href="../onboarding-montagem/OnboardingMontagem.html" class="w-full min-h-[48px] px-gutter-xl rounded-full bg-light-primary text-light-on-primary font-headline text-label-lg flex items-center justify-center gap-gutter-sm" data-design-text-token="label-lg">
+              <span>Publicar sistema da loja</span>
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">rocket_launch</span>
+            </a>
+          </div>
+        </section>
+
+        <!-- Right Live Phone Preview (6 cols) -->
+        <section class="lg:col-span-6 flex flex-col items-center gap-gutter-md">
+          <span class="font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Prévia ao vivo no celular</span>
+
+          <div id="phone-preview" class="w-80 rounded-2xl border-4 border-light-on-surface bg-dark-surface text-dark-on-surface p-gutter-lg shadow-lg flex flex-col gap-gutter-md">
+            <div class="flex items-center justify-between">
+              <div class="flex items-center gap-gutter-sm">
+                <img id="preview-logo" src="https://lh3.googleusercontent.com/aida/ALJJyrBbVvqvGSAm3lPEGQNVbEYB2IP0L0pQ6rhwVVneuSGX5js9s4QN3tsASits0pJhZMmokzUnYuhw3Q19V0bZZs29YlfgBofGldzCtzjXCYGz48sJZhUpdmyCvNvyjKV3NJ5g1-LJcKEtz4uG6AWrB9IHk4NAj-quN8QNhVZEkwi-un3ZG8fERpX97sECsrcKHH6S2h26dAAV4nRcKTLqRIeK_IUo0lghS-woAD8yuIgksMKdLY1YKXqU" alt="Logo prévia" class="w-10 h-10 rounded-full object-cover border border-brand-yellow" data-stitch-original-src="d6c667d3f635102e===../../images/logo_braseiro.jpg">
+                <div>
+                  <span id="preview-name" class="font-headline text-title-md block" data-design-text-token="title-md">Braseiro Burger</span>
+                  <span id="preview-hours" class="font-body text-label-sm opacity-80 block" data-design-text-token="label-sm">18:00 às 23:30</span>
+                </div>
+              </div>
+              <span class="px-gutter-sm py-gutter-xs rounded-full bg-success text-on-success font-label text-label-sm" data-design-text-token="label-sm">Aberto</span>
+            </div>
+
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrDe9r8-V8Ux1UvZajsice9PHYaOY12bTUuLCUkzbT1UNEPJV9RFpFTs99TjTVGUlH3ZPwu-BNIIjb_p9w_crWXdGDiHtS1M-kNk1tQs_GzHM-h0ZcgEyHF2qH9hsc2Gd42lNgRFYpOIJrauuOLrNCA3-UAuHC1ghAIucmSufXPKWA8yhv5RfyBGXsKZSq9sLzfi0Kw1yPbxoGRWF9rlJU17_sU0ZGCNSvL_8tiesfi8DUltXqaBsGaU6jUwNw" alt="Produto destaque" class="w-full h-36 rounded-lg object-cover" data-stitch-original-src="c71af26e070461a7===../../images/burger_duplo_bacon.jpg">
+
+            <div id="preview-card" class="rounded-lg bg-dark-surface-container p-gutter-md flex items-center justify-between">
+              <div>
+                <p class="font-headline text-label-lg" data-design-text-token="label-lg">Braseiro Duplo Bacon</p>
+                <p id="preview-price" class="font-price text-title-md text-dark-primary tabular-nums" data-design-text-token="title-md">R$ 36,90</p>
+              </div>
+              <span id="preview-plus" class="inline-flex items-center justify-center w-9 h-9 rounded bg-dark-primary text-dark-on-primary">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">add</span>
+              </span>
+            </div>
+
+            <div id="preview-cta" class="w-full min-h-[44px] rounded-full bg-dark-primary text-dark-on-primary font-headline text-label-lg flex items-center justify-center" data-design-text-token="label-lg">
+              Ver cardápio
+            </div>
+          </div>
+        </section>
+
+      </main>
+    </div>
+
+  </div>
+
+  <script>
+    (function () {
+      var preview = document.getElementById('phone-preview');
+      var previewCard = document.getElementById('preview-card');
+      var previewPrice = document.getElementById('preview-price');
+      var previewPlus = document.getElementById('preview-plus');
+      var previewCta = document.getElementById('preview-cta');
+      var nameInput = document.getElementById('store-name-input');
+      var previewName = document.getElementById('preview-name');
+
+      nameInput.addEventListener('input', function () {
+        previewName.textContent = nameInput.value || 'Sua Loja';
+      });
+
+      document.getElementById('theme-dark-btn').addEventListener('click', function () {
+        preview.classList.remove('bg-light-surface', 'text-light-on-surface');
+        preview.classList.add('bg-dark-surface', 'text-dark-on-surface');
+        previewCard.classList.remove('bg-light-surface-container');
+        previewCard.classList.add('bg-dark-surface-container');
+        previewPrice.classList.remove('text-light-primary');
+        previewPrice.classList.add('text-dark-primary');
+        previewPlus.classList.remove('bg-light-primary', 'text-light-on-primary');
+        previewPlus.classList.add('bg-dark-primary', 'text-dark-on-primary');
+        previewCta.classList.remove('bg-light-primary', 'text-light-on-primary');
+        previewCta.classList.add('bg-dark-primary', 'text-dark-on-primary');
+      });
+
+      document.getElementById('theme-light-btn').addEventListener('click', function () {
+        preview.classList.remove('bg-dark-surface', 'text-dark-on-surface');
+        preview.classList.add('bg-light-surface', 'text-light-on-surface');
+        previewCard.classList.remove('bg-dark-surface-container');
+        previewCard.classList.add('bg-light-surface-container');
+        previewPrice.classList.remove('text-dark-primary');
+        previewPrice.classList.add('text-light-primary');
+        previewPlus.classList.remove('bg-dark-primary', 'text-dark-on-primary');
+        previewPlus.classList.add('bg-light-primary', 'text-light-on-primary');
+        previewCta.classList.remove('bg-dark-primary', 'text-dark-on-primary');
+        previewCta.classList.add('bg-light-primary', 'text-light-on-primary');
+      });
+    })();
+  </script>
+
+
+</body></html>
